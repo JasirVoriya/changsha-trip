@@ -1,0 +1,2739 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>长沙 2 天周末游 · 行程、夜生活与城市风光机位图</title>
+  <meta name="description" content="2026年11月28日–29日长沙两天周末游交互式路线图：含湘江两岸示意图、岳麓山红枫、恰同学少年广场日落、杜甫江阁亮灯、长沙夜生活与7大城市风光摄影机位。" />
+  <meta property="og:title" content="长沙 2 天周末游 · 交互式路线与摄影机位图" />
+  <meta property="og:description" content="河西红枫、橘子洲、恰同学广场日落、杜甫江阁、坡子街夜生活与7大城市风光摄影机位，支持切换方案并分享链接。" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23D95D39'/%3E%3Ccircle cx='16' cy='14' r='5' fill='none' stroke='white' stroke-width='2.5'/%3E%3Cpath d='M16 25c-4-4.2-7-7.4-7-11a7 7 0 1 1 14 0c0 3.6-3 6.8-7 11z' fill='none' stroke='white' stroke-width='2.2'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      color-scheme: light dark;
+
+      /* Light palette: warm paper + ink + restrained terracotta/teal/amber */
+      --bg-light: #f7f5f0;
+      --surface-light: #ffffff;
+      --subtle-light: #f1eee8;
+      --fg-light: #1e1d1b;
+      --muted-light: #646058;
+      --border-light: #ded9cf;
+      --card-border-light: #e7e2d9;
+      --primary-light: #c84b28;
+      --primary-fg-light: #ffffff;
+      --d1-light: #d95d39;
+      --d2-light: #2b7a78;
+      --c3-light: #5c8a56;
+      --c4-light: #6c5ce7;
+      --c5-light: #64748b;
+      --warn-light: #c4730a;
+      --ok-light: #2d7a46;
+
+      /* Dark palette: calm warm graphite (zero blue-cyan neon) */
+      --bg-dark: #151514;
+      --surface-dark: #1e1e1c;
+      --subtle-dark: #262522;
+      --fg-dark: #f2efe9;
+      --muted-dark: #a5a095;
+      --border-dark: #383631;
+      --card-border-dark: #2f2d29;
+      --primary-dark: #e67350;
+      --primary-fg-dark: #151514;
+      --d1-dark: #e87a58;
+      --d2-dark: #4fb0a9;
+      --c3-dark: #7db075;
+      --c4-dark: #9488f0;
+      --c5-dark: #94a3b8;
+      --warn-dark: #e59a32;
+      --ok-dark: #54ad6e;
+
+      /* Default light tokens (fallback for browsers without light-dark()) */
+      --background: var(--bg-light);
+      --card: var(--surface-light);
+      --content: var(--subtle-light);
+      --foreground: var(--fg-light);
+      --muted-foreground: var(--muted-light);
+      --border: var(--border-light);
+      --card-border: var(--card-border-light);
+      --primary: var(--primary-light);
+      --primary-foreground: var(--primary-fg-light);
+      --chart-1: var(--d1-light);
+      --chart-2: var(--d2-light);
+      --chart-3: var(--c3-light);
+      --chart-4: var(--c4-light);
+      --chart-5: var(--c5-light);
+      --warning: var(--warn-light);
+      --success: var(--ok-light);
+
+      accent-color: var(--primary);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: var(--bg-dark);
+        --card: var(--surface-dark);
+        --content: var(--subtle-dark);
+        --foreground: var(--fg-dark);
+        --muted-foreground: var(--muted-dark);
+        --border: var(--border-dark);
+        --card-border: var(--card-border-dark);
+        --primary: var(--primary-dark);
+        --primary-foreground: var(--primary-fg-dark);
+        --chart-1: var(--d1-dark);
+        --chart-2: var(--d2-dark);
+        --chart-3: var(--c3-dark);
+        --chart-4: var(--c4-dark);
+        --chart-5: var(--c5-dark);
+        --warning: var(--warn-dark);
+        --success: var(--ok-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --background: light-dark(var(--bg-light), var(--bg-dark));
+        --card: light-dark(var(--surface-light), var(--surface-dark));
+        --content: light-dark(var(--subtle-light), var(--subtle-dark));
+        --foreground: light-dark(var(--fg-light), var(--fg-dark));
+        --muted-foreground: light-dark(var(--muted-light), var(--muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --card-border: light-dark(var(--card-border-light), var(--card-border-dark));
+        --primary: light-dark(var(--primary-light), var(--primary-dark));
+        --primary-foreground: light-dark(var(--primary-fg-light), var(--primary-fg-dark));
+        --chart-1: light-dark(var(--d1-light), var(--d1-dark));
+        --chart-2: light-dark(var(--d2-light), var(--d2-dark));
+        --chart-3: light-dark(var(--c3-light), var(--c3-dark));
+        --chart-4: light-dark(var(--c4-light), var(--c4-dark));
+        --chart-5: light-dark(var(--c5-light), var(--c5-dark));
+        --warning: light-dark(var(--warn-light), var(--warn-dark));
+        --success: light-dark(var(--ok-light), var(--ok-dark));
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--foreground);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, p {
+      margin: 0;
+    }
+
+    button, select, input {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    .page-shell {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 18px 16px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .page-shell {
+        padding: 22px 24px 44px;
+      }
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .header-card {
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .header-card {
+        padding: 20px 22px;
+      }
+    }
+
+    .header-top {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (min-width: 960px) {
+      .header-top {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+      }
+    }
+
+    .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      border: 1px solid var(--border);
+      color: var(--muted-foreground);
+    }
+
+    .badge-strong {
+      background-color: var(--content);
+      color: var(--foreground);
+      font-weight: 500;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .page-title {
+      font-size: 20px;
+      font-weight: 650;
+      letter-spacing: -0.015em;
+      line-height: 1.3;
+    }
+
+    @media (min-width: 640px) {
+      .page-title {
+        font-size: 23px;
+      }
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: var(--muted-foreground);
+      max-width: 72ch;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      background-color: var(--content);
+      border: 1px solid var(--border);
+      font-size: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      background-color: var(--content);
+      color: var(--foreground);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--primary);
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: var(--primary-foreground);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.06);
+    }
+
+    .btn-sm {
+      padding: 5px 10px;
+    }
+
+    /* Decision Controls Bar */
+    .controls-grid {
+      padding-top: 14px;
+      border-top: 1px solid var(--card-border);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      font-size: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .controls-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .control-box {
+      padding: 10px 12px;
+      border-radius: 9px;
+      background-color: var(--content);
+      border: 1px solid var(--card-border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .control-title {
+      font-weight: 600;
+      color: var(--foreground);
+    }
+
+    .control-desc {
+      color: var(--muted-foreground);
+      line-height: 1.45;
+    }
+
+    .seg-group {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      padding: 2px;
+      border-radius: 7px;
+      background-color: var(--background);
+      border: 1px solid var(--border);
+      gap: 2px;
+    }
+
+    .seg-group-full {
+      width: 100%;
+    }
+
+    .seg-btn {
+      padding: 5px 9px;
+      font-size: 12px;
+      border-radius: 5px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted-foreground);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .seg-group-full .seg-btn {
+      flex: 1;
+      text-align: center;
+    }
+
+    .seg-btn:hover {
+      color: var(--foreground);
+    }
+
+    .seg-btn[aria-pressed="true"] {
+      background-color: var(--card);
+      color: var(--foreground);
+      border-color: var(--border);
+      font-weight: 600;
+    }
+
+    /* Main 2-Column Workspace */
+    .workspace {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    @media (min-width: 980px) {
+      .workspace {
+        grid-template-columns: 5fr 7fr;
+      }
+      .map-panel {
+        position: sticky;
+        top: 16px;
+      }
+    }
+
+    .map-panel {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .panel-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--foreground);
+    }
+
+    .section-sub {
+      font-size: 12px;
+      color: var(--muted-foreground);
+    }
+
+    .map-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .map-frame {
+      border-radius: 9px;
+      border: 1px solid var(--card-border);
+      background-color: var(--content);
+      overflow: hidden;
+    }
+
+    .map-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .map-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted-foreground);
+    }
+
+    .legend-items {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .diamond-swatch {
+      width: 9px;
+      height: 9px;
+      display: inline-block;
+      transform: rotate(45deg);
+      background-color: var(--warning);
+    }
+
+    .spotlight-box {
+      border-radius: 9px;
+      border: 1px solid var(--card-border);
+      background-color: var(--content);
+      padding: 11px 12px;
+      font-size: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .spotlight-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Tabs */
+    .tabs-card {
+      overflow: hidden;
+    }
+
+    .tablist-scroller {
+      display: flex;
+      overflow-x: auto;
+      scrollbar-width: none;
+      scroll-snap-type: inline proximity;
+      border-bottom: 1px solid var(--border);
+      padding: 0 8px;
+    }
+
+    .tablist-scroller::-webkit-scrollbar {
+      display: none;
+    }
+
+    [role="tab"] {
+      position: relative;
+      flex: none;
+      scroll-snap-align: start;
+      padding: 11px 14px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted-foreground);
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s ease;
+    }
+
+    [role="tab"]:hover {
+      color: var(--foreground);
+    }
+
+    [role="tab"]:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: -2px;
+      border-radius: 6px;
+    }
+
+    [role="tab"][aria-selected="true"] {
+      color: var(--foreground);
+    }
+
+    [role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 8px 0 8px;
+      border-block-end: 2.5px solid var(--primary);
+    }
+
+    /* Never style hidden="until-found" tabpanel directly — style inner wrapper */
+    .tabpanels-host {
+      display: block;
+    }
+
+    .panel-inner {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      padding: 4px 11px;
+      font-size: 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background-color: transparent;
+      color: var(--muted-foreground);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .filter-pill[aria-pressed="true"] {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+
+    /* Native details/summary accordion */
+    .stop-accordion details {
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      background-color: var(--card);
+      transition: border-color 0.15s ease;
+    }
+
+    .stop-accordion details + details {
+      margin-top: 10px;
+    }
+
+    .stop-accordion details.is-highlighted {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px var(--primary);
+    }
+
+    .stop-accordion details.is-done {
+      opacity: 0.78;
+    }
+
+    .stop-accordion summary {
+      list-style: none;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px 14px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .stop-accordion summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .stop-accordion summary::before {
+      content: "";
+      inline-size: 14px;
+      block-size: 14px;
+      margin-top: 4px;
+      flex-shrink: 0;
+      background-color: var(--muted-foreground);
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M3.5 6l4.5 4.5L12.5 6'/%3E%3C/svg%3E") no-repeat center / contain;
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M3.5 6l4.5 4.5L12.5 6'/%3E%3C/svg%3E") no-repeat center / contain;
+      rotate: -90deg;
+    }
+
+    .stop-accordion details[open] > summary::before {
+      rotate: 0deg;
+      background-color: var(--foreground);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .stop-accordion summary::before {
+        transition: rotate 0.2s ease, background-color 0.2s ease;
+      }
+      .stop-accordion details::details-content {
+        transition: block-size, content-visibility, display;
+        transition-duration: 0.26s;
+        transition-timing-function: ease-in-out;
+        transition-behavior: allow-discrete;
+      }
+    }
+
+    .stop-accordion details::details-content {
+      interpolate-size: allow-keywords;
+      overflow: clip;
+      contain: layout;
+    }
+
+    .stop-accordion details:not([open])::details-content {
+      block-size: 0;
+    }
+
+    [command="--toggle-all"][aria-expanded="true"] .label-expand,
+    [command="--toggle-all"][aria-expanded="false"] .label-collapse {
+      display: none;
+    }
+
+    .summary-row {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    @media (min-width: 600px) {
+      .summary-row {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .summary-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .stop-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1px 7px;
+      border-radius: 5px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .stop-title {
+      font-weight: 600;
+      color: var(--foreground);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .stop-title.done {
+      text-decoration: line-through;
+    }
+
+    .summary-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .cat-tag {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      border: 1px solid var(--border);
+      background-color: var(--content);
+      color: var(--muted-foreground);
+    }
+
+    .time-text {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--foreground);
+    }
+
+    .stop-body {
+      padding: 10px 14px 14px;
+      border-top: 1px solid var(--card-border);
+      font-size: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 16px;
+      color: var(--muted-foreground);
+    }
+
+    .tips-list {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted-foreground);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .stop-footer {
+      padding-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .check-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    /* Photo Spot Cards */
+    .photo-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .photo-card {
+      padding: 13px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--card-border);
+      background-color: var(--content);
+      font-size: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color 0.15s ease;
+    }
+
+    .photo-card.is-highlighted {
+      border-color: var(--warning);
+      box-shadow: 0 0 0 1px var(--warning);
+    }
+
+    .photo-card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .photo-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--foreground);
+    }
+
+    .focal-badge {
+      padding: 2px 8px;
+      border-radius: 5px;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      font-weight: 500;
+      color: var(--foreground);
+    }
+
+    /* Info Box */
+    .info-box {
+      border-radius: 9px;
+      border: 1px solid var(--card-border);
+      background-color: var(--content);
+      padding: 12px 14px;
+      font-size: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .compare-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .sub-card {
+      padding: 10px 12px;
+      border-radius: 8px;
+      background-color: var(--card);
+      border: 1px solid var(--card-border);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    /* Gantt */
+    .gantt-axis {
+      position: relative;
+      height: 24px;
+      font-size: 12px;
+      color: var(--muted-foreground);
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .gantt-track {
+      position: relative;
+      height: 56px;
+      border-radius: 9px;
+      background-color: var(--content);
+      border: 1px solid var(--card-border);
+      overflow: hidden;
+    }
+
+    .gantt-block {
+      position: absolute;
+      top: 5px;
+      bottom: 5px;
+      border-radius: 6px;
+      padding: 0 6px;
+      text-align: left;
+      color: #ffffff;
+      overflow: hidden;
+      cursor: pointer;
+      border: 1px solid rgba(0, 0, 0, 0.12);
+      transition: filter 0.15s ease;
+    }
+
+    .gantt-block:hover {
+      filter: brightness(1.08);
+    }
+
+    /* Checklist & Budget */
+    .checklist-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--card-border);
+      background-color: var(--content);
+      cursor: pointer;
+      font-size: 12px;
+      transition: border-color 0.15s ease;
+    }
+
+    .checklist-row:hover {
+      border-color: var(--primary);
+    }
+
+    .urgent-pill {
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 500;
+      background-color: color-mix(in srgb, var(--warning) 18%, transparent);
+      color: var(--warning);
+    }
+
+    .budget-section {
+      padding-top: 14px;
+      border-top: 1px solid var(--card-border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .budget-select-box {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 11px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--card-border);
+      background-color: var(--content);
+      font-size: 12px;
+    }
+
+    .budget-select {
+      width: 100%;
+      padding: 6px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background-color: var(--card);
+      color: var(--foreground);
+      font-size: 12px;
+    }
+
+    .toggle-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--card-border);
+      background-color: var(--content);
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    .budget-bar {
+      width: 100%;
+      height: 12px;
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+      background-color: var(--content);
+      border: 1px solid var(--card-border);
+    }
+
+    .budget-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      font-size: 12px;
+      color: var(--muted-foreground);
+    }
+
+    .budget-total {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--foreground);
+    }
+
+    /* Map animations */
+    .map-node, .photo-pin {
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+
+    .map-node circle.node-dot {
+      transition: r 0.16s ease, stroke-width 0.16s ease;
+    }
+
+    .map-node:hover circle.node-dot,
+    .map-node.active circle.node-dot {
+      stroke-width: 3;
+    }
+
+    .map-node.dimmed, .photo-pin.dimmed {
+      opacity: 0.2;
+    }
+
+    .route-path {
+      transition: opacity 0.22s ease;
+    }
+
+    .route-path.dimmed {
+      opacity: 0.14;
+    }
+
+    @keyframes pulse-ring {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(1.9); opacity: 0; }
+    }
+
+    .pulse-circle {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse-ring 1.6s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-circle {
+        animation: none;
+      }
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .muted {
+      color: var(--muted-foreground);
+    }
+
+    .truncate {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted-foreground);
+      padding-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+
+    <!-- Top Header -->
+    <header class="card header-card">
+      <div class="header-top">
+        <div class="title-block">
+          <div class="badge-row">
+            <span class="badge badge-strong">
+              <span class="dot" style="background-color: var(--chart-1);"></span>
+              2026.11.28 周六 – 11.29 周日 · 定制完整版
+            </span>
+            <span class="badge">
+              日落 17:32 · 江阁亮灯 18:00 · 灯光秀 ~19:30
+            </span>
+          </div>
+          <h1 class="page-title">长沙 2 天周末游 · 行程、夜生活与城市风光机位图</h1>
+          <p class="subtitle">
+            融合河西岳麓山红枫、橘子洲、恰同学少年广场日落、杜甫江阁、坡子街与解放西夜生活，以及 7 大顺路城市风光摄影机位；切换顶部选项可实时生成对应分享链接。
+          </p>
+        </div>
+
+        <div class="header-actions">
+          <div class="stat-pill">
+            <span class="muted">打卡进度</span>
+            <strong id="progress-text" class="tabular-nums">0 / 11</strong>
+          </div>
+          <button type="button" id="btn-share-link" class="btn btn-primary" aria-live="polite">
+            复制当前方案链接
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive Decision Controls Bar -->
+      <div class="controls-grid">
+        <div class="control-box">
+          <div class="control-title">1. 毛泽东故居怎么安排？</div>
+          <div class="seg-group seg-group-full" role="group" aria-label="毛泽东故居方案切换">
+            <button type="button" class="seg-btn" data-mao="city" aria-pressed="true">市区顺路版（推荐）</button>
+            <button type="button" class="seg-btn" data-mao="shaoshan" aria-pressed="false">硬冲韶山版（占半天）</button>
+          </div>
+          <p id="mao-note" class="control-desc">
+            韶山往返需 5–6 小时太赶；周六顺路逛<strong>湖南第一师范旧址</strong>（就在恰同学广场旁走 10 分），零折返！
+          </p>
+        </div>
+
+        <div class="control-box">
+          <div class="control-title">2. 周六深夜夜生活偏好</div>
+          <div class="seg-group seg-group-full" role="group" aria-label="长沙夜生活风格切换">
+            <button type="button" class="seg-btn" data-night="bar" aria-pressed="true">解放西/清吧</button>
+            <button type="button" class="seg-btn" data-night="food" aria-pressed="false">冬瓜山宵夜</button>
+            <button type="button" class="seg-btn" data-night="river" aria-pressed="false">渔人码头</button>
+          </div>
+          <p id="night-note" class="control-desc">
+            坡子街吃完走路 5–8 分钟直达<strong>解放西路</strong>（嗨吧/精酿）或<strong>化龙池</strong>（老街民谣清吧）。
+          </p>
+        </div>
+
+        <div class="control-box">
+          <div class="control-title">3. 周日下午节奏与顺序</div>
+          <div class="seg-group seg-group-full" role="group" aria-label="周日下午游玩顺序切换">
+            <button type="button" class="seg-btn" data-d2order="tianxin-first" aria-pressed="true">天心阁 → 东茅街茶馆</button>
+            <button type="button" class="seg-btn" data-d2order="tea-first" aria-pressed="false">先茶馆 → 天心阁夜游</button>
+          </div>
+          <p class="control-desc">
+            两地步行仅 12 分钟；若周六嗨太晚，周日上午可顺延 1 小时出发。
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 2-Column Workspace -->
+    <main class="workspace">
+
+      <!-- Left Column: Interactive Changsha Schematic Route + Photo Spots Map -->
+      <section class="card map-panel" aria-label="长沙路线与城市风光机位地图">
+        <div class="panel-bar">
+          <div>
+            <h2 class="section-title">空间路线 &amp; 摄影机位图</h2>
+            <p class="section-sub">圆点为行程站 · 菱形标为城市风光机位</p>
+          </div>
+          <div class="map-toolbar">
+            <div class="seg-group" role="group" aria-label="地图图层筛选">
+              <button type="button" class="seg-btn" data-map-filter="all" aria-pressed="true">全部</button>
+              <button type="button" class="seg-btn" data-map-filter="1" aria-pressed="false">D1</button>
+              <button type="button" class="seg-btn" data-map-filter="2" aria-pressed="false">D2</button>
+            </div>
+            <button type="button" id="btn-toggle-photo" aria-pressed="true" class="btn btn-sm" style="border-color: var(--warning);">
+              机位: 开
+            </button>
+            <button type="button" id="btn-play-route" class="btn btn-sm">
+              ▶ 演示
+            </button>
+          </div>
+        </div>
+
+        <div class="map-frame">
+          <svg id="changsha-map" viewBox="0 0 460 520" class="map-svg" role="img" aria-label="长沙两天游玩路线、夜生活与城市风光摄影机位分布图">
+            <defs>
+              <marker id="arrow-d1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--chart-1)" />
+              </marker>
+              <marker id="arrow-d2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+                <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--chart-2)" />
+              </marker>
+            </defs>
+
+            <!-- Grid -->
+            <g opacity="0.22" stroke="var(--border)" stroke-width="1" stroke-dasharray="3 4">
+              <line x1="0" y1="130" x2="460" y2="130" />
+              <line x1="0" y1="260" x2="460" y2="260" />
+              <line x1="0" y1="390" x2="460" y2="390" />
+            </g>
+
+            <!-- West Bank: Yuelu Mountain Terrain -->
+            <g opacity="0.22">
+              <path d="M 16 196 C 30 144, 92 144, 126 190 C 146 224, 142 294, 112 326 C 80 354, 24 336, 14 278 Z" fill="var(--chart-3)" />
+              <path d="M 36 212 C 48 178, 90 180, 106 210 C 120 236, 112 280, 90 300 C 68 316, 40 298, 34 260 Z" fill="var(--chart-3)" opacity="0.7" />
+            </g>
+            <text x="24" y="150" fill="var(--muted-foreground)" font-size="12" font-weight="600">河西 · 岳麓区</text>
+
+            <!-- Xiangjiang River -->
+            <path d="M 176 0 C 192 95, 196 185, 184 280 C 174 370, 168 445, 174 520 L 244 520 C 238 445, 246 370, 254 280 C 264 185, 258 95, 244 0 Z"
+                  fill="var(--chart-2)" opacity="0.14" />
+            <path d="M 176 0 C 192 95, 196 185, 184 280 C 174 370, 168 445, 174 520" fill="none" stroke="var(--chart-2)" stroke-opacity="0.34" stroke-width="1.5" />
+            <path d="M 244 0 C 258 95, 264 185, 254 280 C 246 370, 238 445, 244 520" fill="none" stroke="var(--chart-2)" stroke-opacity="0.34" stroke-width="1.5" />
+            <text x="208" y="34" fill="var(--muted-foreground)" font-size="12" text-anchor="middle" letter-spacing="3">湘江</text>
+
+            <!-- Orange Isle -->
+            <path d="M 213 180 C 224 180, 229 225, 224 300 C 221 355, 214 398, 206 404 C 198 398, 197 352, 200 298 C 203 228, 204 180, 213 180 Z"
+                  fill="var(--chart-3)" fill-opacity="0.28" stroke="var(--chart-3)" stroke-opacity="0.6" stroke-width="1.2" />
+            <text x="209" y="378" fill="var(--muted-foreground)" font-size="12" text-anchor="middle">洲头雕塑</text>
+
+            <!-- Bridges -->
+            <line x1="138" y1="224" x2="296" y2="224" stroke="var(--border)" stroke-width="4" stroke-linecap="round" />
+            <line x1="138" y1="224" x2="296" y2="224" stroke="var(--muted-foreground)" stroke-width="1" stroke-dasharray="4 3" />
+            <text x="164" y="216" fill="var(--muted-foreground)" font-size="12" text-anchor="middle">地铁2号线</text>
+
+            <!-- Sightline from Qia Tongxue Square to Statue -->
+            <line x1="256" y1="412" x2="218" y2="394" stroke="var(--warning)" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.85" />
+
+            <!-- East Bank Zone Labels -->
+            <text x="338" y="34" fill="var(--muted-foreground)" font-size="12" font-weight="600">河东 · 商圈/老城</text>
+
+            <!-- Compass -->
+            <g transform="translate(432, 24)" fill="var(--muted-foreground)">
+              <circle cx="0" cy="0" r="12" fill="var(--card)" stroke="var(--border)" stroke-width="1" />
+              <text x="0" y="4" font-size="12" font-weight="600" text-anchor="middle">N</text>
+            </g>
+
+            <!-- Airport Entry Badge -->
+            <g transform="translate(392, 82)">
+              <rect x="-56" y="-13" width="112" height="24" rx="6" fill="var(--card)" stroke="var(--border)" />
+              <text x="0" y="4" fill="var(--muted-foreground)" font-size="12" text-anchor="middle">✈ 黄花机场 09:30</text>
+            </g>
+
+            <!-- Shaoshan Southwest Arrow Badge -->
+            <g id="shaoshan-badge" style="display: none;" transform="translate(86, 484)">
+              <rect x="-74" y="-14" width="148" height="26" rx="6" fill="var(--card)" stroke="var(--chart-2)" stroke-width="1.5" />
+              <text x="0" y="3" fill="var(--foreground)" font-size="12" font-weight="600" text-anchor="middle">↙ 韶山故居（95km高铁）</text>
+            </g>
+
+            <!-- Dynamic Layers -->
+            <g id="map-routes-layer"></g>
+            <g id="map-nodes-layer"></g>
+            <g id="map-photo-layer"></g>
+
+            <!-- Animated Traveler Marker -->
+            <g id="traveler-marker" style="display: none;">
+              <circle r="11" fill="var(--primary)" opacity="0.22" class="pulse-circle"></circle>
+              <circle r="5.5" fill="var(--primary)" stroke="var(--card)" stroke-width="2"></circle>
+            </g>
+          </svg>
+        </div>
+
+        <div class="map-legend">
+          <div class="legend-items">
+            <span class="legend-item">
+              <span class="dot" style="background-color: var(--chart-1);"></span>
+              Day 1
+            </span>
+            <span class="legend-item">
+              <span class="dot" style="background-color: var(--chart-2);"></span>
+              Day 2
+            </span>
+            <span class="legend-item">
+              <span class="diamond-swatch"></span>
+              城市风光机位
+            </span>
+          </div>
+          <span id="map-status-hint" class="tabular-nums">11 站 + 7 机位</span>
+        </div>
+
+        <div id="map-spotlight" class="spotlight-box">
+          <div class="spotlight-head">
+            <strong id="spot-badge">点击地图圆点或菱形机位标</strong>
+            <span id="spot-time" class="tabular-nums muted">双向联动详情</span>
+          </div>
+          <p id="spot-desc" class="muted">
+            已将 7 个顺路城市风光机位直接叠加在地图上，无需额外绕远路，边玩边出大片！
+          </p>
+        </div>
+      </section>
+
+      <!-- Right Column: Multi-tab Workspace -->
+      <section class="card tabs-card" aria-label="行程、机位与工具面板">
+        <div class="tablist-scroller" focusgroup="tablist nomemory" role="tablist" aria-label="规划面板视图切换">
+          <button type="button" role="tab" id="tab-day1" aria-selected="true" focusgroupstart data-panel="panel-day1" data-tabkey="day1">
+            Day 1 · 周六+夜生活
+          </button>
+          <button type="button" role="tab" id="tab-day2" aria-selected="false" data-panel="panel-day2" data-tabkey="day2">
+            Day 2 · 周日
+          </button>
+          <button type="button" role="tab" id="tab-photo" aria-selected="false" data-panel="panel-photo" data-tabkey="photo">
+            城市风光机位 (7)
+          </button>
+          <button type="button" role="tab" id="tab-gantt" aria-selected="false" data-panel="panel-gantt" data-tabkey="gantt">
+            时间轴总览
+          </button>
+          <button type="button" role="tab" id="tab-prep" aria-selected="false" data-panel="panel-prep" data-tabkey="prep">
+            清单 &amp; 预算
+          </button>
+        </div>
+
+        <div class="tabpanels-host">
+
+          <!-- Panel 1: Day 1 -->
+          <div role="tabpanel" id="panel-day1" aria-labelledby="tab-day1" tabindex="0">
+            <div class="panel-inner">
+              <div class="panel-bar">
+                <div>
+                  <h2 id="day1-heading" class="section-title">
+                    周六：落地 → 橘子洲 → 第一师范/恰同学日落 → 江阁/坡子街 → 深夜夜生活
+                  </h2>
+                  <p class="section-sub">傍晚由南向北一条直线逛完日落、蓝调亮灯、老城干饭与不眠夜生活</p>
+                </div>
+                <button type="button" commandfor="day1-accordion" command="--toggle-all" aria-expanded="false" class="btn btn-sm">
+                  <span class="label-expand">全部展开</span>
+                  <span class="label-collapse">全部收起</span>
+                </button>
+              </div>
+
+              <div class="pill-row" role="group" aria-label="Day 1 类型筛选">
+                <button type="button" class="filter-pill" data-day="1" data-cat="all" aria-pressed="true">全部</button>
+                <button type="button" class="filter-pill" data-day="1" data-cat="sight" aria-pressed="false">景点/红色/日落</button>
+                <button type="button" class="filter-pill" data-day="1" data-cat="food" aria-pressed="false">干饭/宵夜</button>
+                <button type="button" class="filter-pill" data-day="1" data-cat="night" aria-pressed="false">夜景 &amp; 夜生活</button>
+              </div>
+
+              <div id="day1-accordion" class="stop-accordion" aria-label="周六行程站点列表"></div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Day 2 -->
+          <div role="tabpanel" id="panel-day2" aria-labelledby="tab-day2" hidden="until-found">
+            <div class="panel-inner">
+              <div class="panel-bar">
+                <div>
+                  <h2 id="day2-heading" class="section-title">
+                    周日：岳麓山/飞来石/云麓宫 · 江滩公园 · 天心阁 → 东茅街茶馆
+                  </h2>
+                  <p id="day2-summary" class="section-sub">
+                    河西赏枫俯瞰全城天际线 + 江滩吹风，下午回河东逛天心阁与东茅街茶馆
+                  </p>
+                </div>
+                <button type="button" commandfor="day2-accordion" command="--toggle-all" aria-expanded="false" class="btn btn-sm">
+                  <span class="label-expand">全部展开</span>
+                  <span class="label-collapse">全部收起</span>
+                </button>
+              </div>
+
+              <div id="day2-accordion" class="stop-accordion" aria-label="周日行程站点列表"></div>
+            </div>
+          </div>
+
+          <!-- Panel 3: Photo Spots -->
+          <div role="tabpanel" id="panel-photo" aria-labelledby="tab-photo" hidden="until-found">
+            <div class="panel-inner">
+              <div>
+                <h2 class="section-title">长沙城市风光摄影机位指南（7 大实测出片点）</h2>
+                <p class="section-sub">前 6 个完全嵌在两天行程里无需绕路，第 7 个为高空上帝视角进阶选修</p>
+              </div>
+
+              <div class="pill-row" role="group" aria-label="摄影机位风格筛选">
+                <button type="button" class="filter-pill" data-photo-filter="all" aria-pressed="true">全部机位</button>
+                <button type="button" class="filter-pill" data-photo-filter="tele" aria-pressed="false">长焦压缩</button>
+                <button type="button" class="filter-pill" data-photo-filter="blue" aria-pressed="false">日落 / 蓝调</button>
+                <button type="button" class="filter-pill" data-photo-filter="ancient" aria-pressed="false">古今同框</button>
+                <button type="button" class="filter-pill" data-photo-filter="aerial" aria-pressed="false">高空全景</button>
+              </div>
+
+              <div id="photo-spots-list" class="photo-list"></div>
+
+              <div class="info-box">
+                <strong>长沙城市风光拍摄黄金参数与滤镜提醒</strong>
+                <p class="muted">
+                  <strong>核心镜头组合：</strong>1 支广角（16–35mm 拍大桥延伸线、古阁与全景晚霞）+ <strong>1 支中长焦（70–200mm / 100–400mm，长沙最出片焦段，压缩湘江+橘子洲+CBD！）</strong>；爱晚亭红枫人文可配 35/50/85mm。
+                </p>
+                <p class="muted">
+                  <strong>时间与滤镜：</strong>11 月底日落约 <strong>17:32</strong>，蓝调窗口仅 <strong>17:45–18:25</strong>，湘江灯光秀约 <strong>19:30</strong> 开启。推荐带 <strong>CPL 偏振镜</strong>（消江面/爱晚亭水反光）、<strong>GND/ND 滤镜</strong>（平衡晚霞大光比或慢门拉丝江水）及轻便三脚架拍车轨。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 4: Gantt Timeline -->
+          <div role="tabpanel" id="panel-gantt" aria-labelledby="tab-gantt" hidden="until-found">
+            <div class="panel-inner">
+              <div class="panel-bar">
+                <div>
+                  <h2 class="section-title">两天时间块分布图（07:30 – 次日 01:00）</h2>
+                  <p class="section-sub">标尺含 17:32 落日线、18:00 江阁亮灯线与 19:30 湘江灯光秀线</p>
+                </div>
+                <div class="legend-items" style="font-size: 12px; color: var(--muted-foreground);">
+                  <span class="legend-item"><span class="dot" style="border-radius: 2px; background-color: var(--chart-1);"></span>景点/红色/日落</span>
+                  <span class="legend-item"><span class="dot" style="border-radius: 2px; background-color: var(--chart-3);"></span>正餐/茶馆</span>
+                  <span class="legend-item"><span class="dot" style="border-radius: 2px; background-color: var(--chart-4);"></span>夜景/夜生活</span>
+                </div>
+              </div>
+
+              <div id="gantt-container" style="display: flex; flex-direction: column; gap: 14px;"></div>
+
+              <div class="info-box">
+                <strong>毛泽东故居「去韶山 vs 留市区」时间账对比</strong>
+                <div class="compare-grid">
+                  <div class="sub-card">
+                    <strong style="color: var(--success);">推荐：市区顺路红色地标（+45 分钟）</strong>
+                    <span class="muted">周六恰同学广场旁步行 10 分钟即<strong>湖南第一师范旧址</strong>（毛主席求学/执教 8 年）；若周日还想去<strong>清水塘毛泽东杨开慧故居</strong>（免费，<strong>16:30 停入</strong>，距天心阁/东茅街约 5km 打车 15 分钟），建议 14:30 先逛完再去东茅街与天心阁夜场。</span>
+                  </div>
+                  <div class="sub-card">
+                    <strong style="color: var(--warning);">备选：高铁去韶山故居（需 5.5 小时）</strong>
+                    <span class="muted">长沙南→韶山南高铁 25 分 + 市区往返南站 80 分 + 景区接驳 50 分 + 排队参观 2 小时；若一定要去，只能用周日上午置换掉岳麓山与江滩公园（在顶部可一键模拟）。</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 5: Checklist & Budget -->
+          <div role="tabpanel" id="panel-prep" aria-labelledby="tab-prep" hidden="until-found">
+            <div class="panel-inner">
+              <div class="panel-bar">
+                <h2 class="section-title">行前预约 &amp; 摄影装备清单</h2>
+                <span id="checklist-count" class="section-sub tabular-nums">0 / 7 完成</span>
+              </div>
+              <div id="checklist-container" style="display: flex; flex-direction: column; gap: 8px;"></div>
+
+              <div class="budget-section">
+                <div class="panel-bar">
+                  <div>
+                    <h2 class="section-title">人均预算动态估算器（不含机票）</h2>
+                    <p class="section-sub">含机场接驳 + 1 晚住宿 + 餐饮 + 夜生活 + 门票</p>
+                  </div>
+                  <div style="text-align: right;">
+                    <div class="section-sub">预估人均总计</div>
+                    <div id="budget-total" class="budget-total tabular-nums">¥ 945</div>
+                  </div>
+                </div>
+
+                <div class="compare-grid">
+                  <label class="budget-select-box">
+                    <strong>酒店档次（1 晚，按 2 人拼房人均）</strong>
+                    <select id="opt-hotel" class="budget-select">
+                      <option value="160">经济舒适型（五一/黄兴周边 ¥160/人）</option>
+                      <option value="280" selected>中高端精选（五一/湘江中路 ¥280/人）</option>
+                      <option value="480">江景品质酒店（直面湘江夜景 ¥480/人）</option>
+                    </select>
+                  </label>
+
+                  <label class="budget-select-box">
+                    <strong>美食 + 夜生活预算（正餐/酒水/宵夜/茶颜）</strong>
+                    <select id="opt-food" class="budget-select">
+                      <option value="320">轻享微醺版（湘菜 + 1 杯鸡尾酒/烧烤 ¥320）</option>
+                      <option value="460" selected>痛快夜生活版（湘菜 + 清吧/精酿 + 宵夜 ¥460）</option>
+                      <option value="680">解放西派对全开版（含卡座 AA/龙虾大餐 ¥680）</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="pill-row">
+                  <label class="toggle-chip"><input type="checkbox" id="opt-train" checked /> 橘子洲小火车 ¥40</label>
+                  <label class="toggle-chip"><input type="checkbox" id="opt-shuyuan" checked /> 岳麓书院 ¥40</label>
+                  <label class="toggle-chip"><input type="checkbox" id="opt-cable" checked /> 索道/滑道 ¥35</label>
+                  <label class="toggle-chip"><input type="checkbox" id="opt-tianxin" checked /> 天心阁 ¥32</label>
+                  <label class="toggle-chip"><input type="checkbox" id="opt-shaoshan-rail" /> 韶山高铁往返+换乘 ¥80</label>
+                  <label class="toggle-chip"><input type="checkbox" id="opt-airport" checked /> 机场接驳 ¥50</label>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 6px;">
+                  <div id="budget-bar" class="budget-bar"></div>
+                  <div id="budget-legend" class="budget-legend tabular-nums"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-note">
+      长沙 2 天周末游交互式攻略（2026.11.28–11.29）· 零外部依赖静态站 · 打卡记录自动保存在本机浏览器
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'changsha_trip_web_20261128_v1';
+
+      const state = {
+        maoPlan: 'city',          // 'city' | 'shaoshan'
+        nightStyle: 'bar',        // 'bar' | 'food' | 'river'
+        d2Order: 'tianxin-first', // 'tianxin-first' | 'tea-first'
+        mapFilter: 'all',         // 'all' | '1' | '2'
+        showPhotoPins: true,
+        activeTabKey: 'day1',     // 'day1' | 'day2' | 'photo' | 'gantt' | 'prep'
+        dayCatFilter: { 1: 'all' },
+        photoFilter: 'all',
+        selectedStopId: null,
+        selectedPhotoId: null,
+        doneStops: {},
+        doneChecklist: {},
+        animating: false
+      };
+
+      // Restore local progress
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+        if (saved.doneStops) state.doneStops = saved.doneStops;
+        if (saved.doneChecklist) state.doneChecklist = saved.doneChecklist;
+      } catch (_) {}
+
+      // Hydrate shareable options from URL query params
+      function hydrateFromUrl() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const mao = params.get('mao');
+          if (mao === 'city' || mao === 'shaoshan') state.maoPlan = mao;
+          const night = params.get('night');
+          if (night === 'bar' || night === 'food' || night === 'river') state.nightStyle = night;
+          const d2 = params.get('d2');
+          if (d2 === 'tianxin-first' || d2 === 'tea-first') state.d2Order = d2;
+          const photo = params.get('photo');
+          if (photo === '0') state.showPhotoPins = false;
+          if (photo === '1') state.showPhotoPins = true;
+          const tab = params.get('tab');
+          if (['day1', 'day2', 'photo', 'gantt', 'prep'].includes(tab)) state.activeTabKey = tab;
+        } catch (_) {}
+      }
+
+      function syncUrlParams() {
+        try {
+          const url = new URL(window.location.href);
+          url.searchParams.set('mao', state.maoPlan);
+          url.searchParams.set('night', state.nightStyle);
+          url.searchParams.set('d2', state.d2Order);
+          url.searchParams.set('photo', state.showPhotoPins ? '1' : '0');
+          url.searchParams.set('tab', state.activeTabKey);
+          window.history.replaceState(null, '', url.toString());
+        } catch (_) {}
+      }
+
+      function persist() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            doneStops: state.doneStops,
+            doneChecklist: state.doneChecklist
+          }));
+        } catch (_) {}
+      }
+
+      // 7 Curated Urban Landscape Photography Spots
+      const PHOTO_SPOTS = [
+        {
+          id: 'p1',
+          day: 1,
+          name: '恰同学少年广场 · 滨江长廊 & 红砖门洞',
+          shortName: '机位① 恰同学日落',
+          tags: ['tele', 'blue'],
+          focal: '70-200mm / 手机3x–5x',
+          bestTime: '周六 17:00–17:50（17:32 落日）',
+          x: 254,
+          y: 422,
+          inRoute: '嵌在 Day 1 行程内',
+          composition: '长焦压缩「江面游船 + 橘子洲头毛主席雕塑 + 背后岳麓山落日」；也可站在民国红砖拱门内作前景拍江面剪影。'
+        },
+        {
+          id: 'p2',
+          day: 1,
+          name: '杜甫江阁 · 对面斑马线 & 湘江步道',
+          shortName: '机位② 杜甫江阁蓝调',
+          tags: ['blue', 'ancient'],
+          focal: '24-70mm / 85mm',
+          bestTime: '周六 18:00–18:35（18:00 整亮灯）',
+          x: 262,
+          y: 326,
+          inRoute: '嵌在 Day 1 行程内',
+          composition: '深蓝暮色天空下，拍金碧辉煌的仿古飞檐与背后现代摩天高楼古今同框；低机位慢门可拉出湘江中路车轨。'
+        },
+        {
+          id: 'p3',
+          day: 1,
+          name: '橘子洲头望江亭 & 橘子洲大桥（西望晚霞/东拍天际线）',
+          shortName: '机位③ 橘子洲/大桥',
+          tags: ['tele', 'ancient', 'blue'],
+          focal: '16-35mm + 70-200mm',
+          bestTime: '周六 13:30–15:20（大桥日落也极绝）',
+          x: 212,
+          y: 344,
+          inRoute: '嵌在 Day 1 行程内',
+          composition: '望江亭中式花窗框住伟人雕塑；东岸江边顺光直拍河东 IFS / 世茂超高层天际线；上橘子洲大桥可广角拍桥体延伸线，或长焦抓岳麓山电视塔剪影。'
+        },
+        {
+          id: 'p4',
+          day: 2,
+          name: '岳麓山 · 飞来石观景台 / 云麓宫飞檐 & 全景索道',
+          shortName: '机位④ 飞来石/云麓宫',
+          tags: ['ancient', 'aerial', 'tele'],
+          focal: '70-200mm / 100-400mm + 16-35mm',
+          bestTime: '周日 10:00–11:30',
+          x: 68,
+          y: 234,
+          inRoute: '嵌在 Day 2 行程内',
+          composition: '双王牌机位：①「飞来石」用 70–200mm/100–400mm 强压缩橘子洲头+湘江+IFS 天际线，广角配奇石拍大景；②「云麓宫」红墙飞檐做前景拍古今对话（注：爱晚亭在山谷低处，只用 35/50/85mm 拍红枫古亭，不拍晚霞）。'
+        },
+        {
+          id: 'p5',
+          day: 2,
+          name: '河西江滩公园（天马山 / 阜埠河段）',
+          shortName: '机位⑤ 江滩天际线',
+          tags: ['tele', 'blue'],
+          focal: '70-200mm / 200-400mm',
+          bestTime: '周日 12:30–14:00（夜景 19:30 灯光秀更绝）',
+          x: 164,
+          y: 356,
+          inRoute: '嵌在 Day 2 行程内',
+          composition: '以秋冬芦苇荡和石滩做前景，隔江拉近河东五一 CBD 天际线与杜甫江阁、橘子洲头三层叠加构图。'
+        },
+        {
+          id: 'p6',
+          day: 2,
+          name: '天心阁古城墙 · 阁楼与现代城景',
+          shortName: '机位⑥ 天心阁古今',
+          tags: ['ancient', 'blue'],
+          focal: '35-85mm',
+          bestTime: '周日 15:30–17:30（或 18:30 夜场）',
+          x: 376,
+          y: 316,
+          inRoute: '嵌在 Day 2 行程内',
+          composition: '下午低角度斜阳扫过城墙青砖与朱红斗拱，侧拍老城民居与远处高楼并存的时空反差感。'
+        },
+        {
+          id: 'p7',
+          day: 1,
+          name: '进阶选修：渔人码头 / 福元路大桥 & 万家丽 28F 停机坪',
+          shortName: '机位⑦ 高空/滨江进阶',
+          tags: ['aerial', 'blue'],
+          focal: '16-35mm 广角 + 70-200mm',
+          bestTime: '周六 19:30 灯光秀 / 日落蓝调',
+          x: 152,
+          y: 94,
+          inRoute: '渔人码头夜生活顺路 / 万家丽免费高空',
+          composition: '① 若周六夜生活去河西渔人码头，顺手拍河东万达+IFS 灯光秀倒影与福元路红色钢拱桥；② 若想拍 360° 城市高空上帝视角，地铁 15 分钟可冲万家丽 28 楼免费停机坪。'
+        }
+      ];
+
+      function getNightStopData() {
+        if (state.nightStyle === 'food') {
+          return {
+            name: '深夜江湖宵夜：冬瓜山美食街（烧烤+热卤）',
+            shortName: '冬瓜山夜宵',
+            area: '河东 · 天心区冬瓜山',
+            x: 326,
+            y: 416,
+            cost: '人均 ¥60–100',
+            transit: '从坡子街打车仅 8–10 分钟（地铁1号线南门口附近）',
+            highlights: '老长沙深夜烟火天花板！必吃盟重烧烤（烈火牛肉/湘西牛油）、丹丹热卤（猪油拌粉+卤菜）、冬瓜山肉肠、紫苏桃子姜，边撸串边喝冰啤酒聊今天拍的大片，越晚越热闹。',
+            tips: [
+              '盟重烧烤周末宵夜场极火爆，建议 20:30 左右先在手机取号！',
+              '如果还想喝一杯，吃完可以顺路去化龙池清吧听民谣收尾。'
+            ]
+          };
+        }
+        if (state.nightStyle === 'river') {
+          return {
+            name: '江边夜生活 + 拍灯光秀：河西渔人码头',
+            shortName: '渔人码头夜游',
+            area: '河西 · 湘江西岸滨江',
+            x: 158,
+            y: 120,
+            cost: '人均 ¥90–150',
+            transit: '从坡子街过江打车约 15 分钟（顺路拍江对岸五一灯光秀！）',
+            highlights: '把「夜生活」和「城市风光机位」合二为一的神仙选择！欧式滨江露台吹江风、吃小龙虾/精酿、听露天弹唱，抬头就是整个河东万达+IFS 璀璨天际线倒影，随手架脚架就是湘江夜景大片。',
+            tips: [
+              '部分江边网红店价格偏高，建议先看团购/点评；旁边就是福元路大桥红拱机位。',
+              '深夜打车回五一广场约 12 分钟，不堵车非常顺畅。'
+            ]
+          };
+        }
+        return {
+          name: '长沙不夜城：解放西路酒吧街 / 化龙池清吧',
+          shortName: '解放西/化龙池',
+          area: '河东 · 解放西 & 化龙池（紧邻坡子街）',
+          x: 334,
+          y: 256,
+          cost: '清吧人均 ¥80–150 / 嗨吧按需',
+          transit: '从坡子街向东步行仅 5–8 分钟无缝切换，玩完走回酒店！',
+          highlights: '全中国顶流夜生活主场！① 想蹦迪热舞冲解放西路（SUPRE MONKEY / X-STA·XS / 十二兽，或潮流精酿 HIB HUB）；② 想微醺聊天冲麻石老街「化龙池」民谣清吧，或网红中药房概念酒馆「Bar Fable 寓·药到病除」、看江景的「方寸LIFE」。',
+          tips: [
+            '周六晚解放西 22:30 后打车极堵，住五一/黄兴周边直接步行回酒店最爽！',
+            '如果玩到凌晨 1 点以后，明天周日上午建议把出发时间顺延至 10:00。'
+          ]
+        };
+      }
+
+      function getActiveStops() {
+        const night = getNightStopData();
+
+        const day1 = [
+          {
+            id: 'd1-1', day: 1, order: 1, cat: 'transit', catLabel: '抵达入住',
+            name: '黄花机场 → 酒店放行李', shortName: '酒店入住', area: '黄花机场 → 五一/市中心',
+            startTime: '09:30', endTime: '10:30', x: 344, y: 152,
+            cost: '地铁 ¥6 / 打车 ¥70–90',
+            transit: '地铁6号线进城（~55分）或网约车（~45分）',
+            highlights: '落地直奔五一广场/湘江中路一带酒店寄存行李、整理相机电池和镜头，轻装开启两天旅程。',
+            tips: ['强烈建议住五一广场/黄兴广场/湘江中路，周六深夜逛完解放西直接步行回酒店免排队打车。']
+          },
+          {
+            id: 'd1-2', day: 1, order: 2, cat: 'food', catLabel: '首顿湘菜',
+            name: '午餐：地道湘菜 + 第一杯茶颜', shortName: '首顿午餐', area: '河东 · 五一商圈',
+            startTime: '11:00', endTime: '13:00', x: 318, y: 196,
+            cost: '人均 ¥70–100', transit: '酒店周边步行即达',
+            highlights: '11:00 刚好卡热门湘菜馆刚开餐不排长队！推荐笨萝卜、费大厨、炊烟小炒黄牛肉或一盏灯，饭后买杯茶颜带去橘子洲。',
+            tips: ['10:35 左右先在手机线上取号，11:00 准点进店干饭。']
+          },
+          {
+            id: 'd1-3', day: 1, order: 3, cat: 'sight', catLabel: '地标+机位③',
+            name: '逛橘子洲（小火车打卡洲头 + 望江亭拍天际线）', shortName: '橘子洲', area: '江心 · 橘子洲景区',
+            startTime: '13:00', endTime: '15:15', x: 212, y: 286,
+            cost: '大门免费 / 小火车 ¥40',
+            transit: '地铁2号线「五一广场站」→「橘子洲站」（仅 2 站）',
+            highlights: '乘观光小火车直达洲头打卡毛泽东青年艺术雕塑；摄影重点在「望江亭」花窗构图和东岸顺光拍河东超高层天际线！',
+            tips: ['务必提前在「岳麓山橘子洲旅游区」预约周六下午场，刷身份证入园。']
+          },
+          {
+            id: 'd1-4', day: 1, order: 4, cat: 'sight',
+            catLabel: state.maoPlan === 'city' ? '红色+机位①日落' : '机位①日落',
+            name: state.maoPlan === 'city'
+              ? '湖南第一师范旧址（顺路）→ 恰同学少年广场等日落'
+              : '恰同学少年广场 · 等湘江日落',
+            shortName: state.maoPlan === 'city' ? '一师+恰同学' : '恰同学广场',
+            area: '河东偏南 · 碧沙湖湘江边',
+            startTime: '15:30', endTime: '18:00', x: 268, y: 408,
+            cost: '均免费（第一师范需关注预约）',
+            transit: '橘子洲坐地铁2转4号线至「碧沙湖站」5口（或出洲打车 15 分钟）',
+            highlights: state.maoPlan === 'city'
+              ? '【市区零折返红色平替】先花 45 分钟逛「湖南第一师范（城南书院校区）」（毛主席求学执教 8 年地，民国红砖拱廊超好拍！），16:40 步行 10 分钟到「恰同学少年广场」抢江边机位，用长焦拍 17:32 落日 + 隔江毛主席雕塑同框！'
+              : '正对橘子洲头雕塑的宝藏机位！先拍红砖复古墙与老站台，17:00 占前排长焦守候 17:32 湘江鎏金落日！',
+            tips: [
+              '11月底日落约 17:31–17:33，带 70-200mm 长焦（或手机 3x–5x）出片率极高！',
+              '17:50 落日收尾即动身向北去杜甫江阁，正好卡 18:00 亮灯。'
+            ]
+          },
+          {
+            id: 'd1-5', day: 1, order: 5, cat: 'night', catLabel: '18:00亮灯+机位②',
+            name: '杜甫江阁（卡 18:00 亮灯拍蓝调古今同框）', shortName: '杜甫江阁', area: '河东 · 湘江中路',
+            startTime: '18:00', endTime: '18:45', x: 274, y: 318,
+            cost: '外景免费 / 登阁 ¥18',
+            transit: '恰同学少年广场沿湘江中路向北打车仅 8 分钟',
+            highlights: '冬季 18:00 整亮灯！18:00–18:35 蓝调时刻天空深蓝 + 暖金飞檐，马路对面低角度可拍车流光轨与背后高楼古今同框。',
+            tips: ['外景免费即可拍出顶级大片；江边风大注意保暖。']
+          },
+          {
+            id: 'd1-6', day: 1, order: 6, cat: 'food', catLabel: '晚饭+复古街景',
+            name: '超级文和友 → 坡子街晚饭 & 小吃', shortName: '文和友/坡子街', area: '河东 · 海信广场 & 坡子街',
+            startTime: '18:45', endTime: '21:15', x: 296, y: 256,
+            cost: '人均 ¥90–130',
+            transit: '杜甫江阁向北步行 5 分钟到海信广场（文和友），再走 5 分钟即坡子街',
+            highlights: '先钻进文和友拍赛博复古 80 年代老长沙室内街景（免费逛拍，广角极出片），随后到坡子街/火宫殿吃湘菜、臭豆腐、糖油粑粑垫好肚子，准备迎接下半场夜生活！',
+            tips: ['若想拍 19:30 湘江两岸主楼灯光秀，可在海信广场江边顺手拍几张再进坡子街。']
+          },
+          {
+            id: 'd1-7', day: 1, order: 7, cat: 'night', catLabel: '长沙夜生活',
+            name: night.name, shortName: night.shortName, area: night.area,
+            startTime: '21:30', endTime: '24:30', x: night.x, y: night.y,
+            cost: night.cost, transit: night.transit, highlights: night.highlights, tips: night.tips
+          }
+        ];
+
+        let day2Morning = [];
+        if (state.maoPlan === 'shaoshan') {
+          day2Morning = [
+            {
+              id: 'd2-1', day: 2, order: 1, cat: 'sight', catLabel: '韶山往返(5.5h)',
+              name: '高铁赴韶山：毛泽东同志故居 & 铜像广场', shortName: '韶山故居(高铁)',
+              area: '湘潭韶山市（距长沙 ~95km）', startTime: '07:30', endTime: '13:30', x: 86, y: 452,
+              cost: '故居免费 / 高铁往返+换乘约 ¥80',
+              transit: '07:30 去长沙南站 → 乘高铁 25 分到韶山南 → 换旅游巴士 30 分进景区（12:30 左右返程）',
+              highlights: '【实话实说的时间账】如果一定要去韶山毛泽东同志故居，周日必须早起并置换掉「岳麓山 + 爱晚亭 + 江滩公园」，往返含排队至少占满整个上午到中午，下午 14:00 回到市区还能稳稳接上天心阁和东茅街茶馆！',
+              tips: [
+                '必须提前在微信「天下韶山」小程序实名预约毛泽东同志故居，带身份证原件！',
+                '注意：这样周六晚夜生活就别熬太晚，否则周日 7 点起不来赶高铁。'
+              ]
+            }
+          ];
+        } else {
+          day2Morning = [
+            {
+              id: 'd2-1', day: 2, order: 1, cat: 'sight', catLabel: '红枫+机位④',
+              name: '岳麓山 · 岳麓书院 · 爱晚亭（飞来石/云麓宫俯瞰机位）', shortName: '岳麓山/书院',
+              area: '河西 · 岳麓山', startTime: '09:00', endTime: '12:00', x: 84, y: 248,
+              cost: '大门免费 / 书院 ¥40 / 索道或观光车 ¥20–35',
+              transit: '地铁2转4号线「湖南大学站」2口入南门（若周六夜生活晚睡可顺延 10:00 出发）',
+              highlights: '南门进 → 岳麓书院 → 后门直出爱晚亭（35/50/85mm 拍 11 月底巅峰红枫与古亭）→ 上行至「飞来石观景台 / 云麓宫」用 70–200mm 拍飞檐+IFS+橘子洲头超强压缩大片！下山可乘观光车回南门或坐玻璃索道拍城市全景切面。',
+              tips: [
+                '提前预约「岳麓山橘子洲旅游区」周日上午场，带身份证。',
+                '爱晚亭位于山谷低处仅适合拍古风人文，拍城市天际线务必登至飞来石或云麓宫！'
+              ]
+            },
+            {
+              id: 'd2-2', day: 2, order: 2, cat: 'walk', catLabel: '江滩+机位⑤',
+              name: '大学城午饭 + 河西江滩公园（拍 CBD 天际线）', shortName: '江滩公园',
+              area: '河西 · 潇湘中路 / 阜埠河江滩', startTime: '12:00', endTime: '14:00', x: 154, y: 344,
+              cost: '免费入园 / 午餐 ¥45–70',
+              transit: '下山逛麓山南路干饭后步行或打车 6 分钟至天马山/阜埠河江滩',
+              highlights: '吃碗长沙扁粉或大学城小吃，漫步河西江滩芦苇荡步道，隔江长焦拍河东五一 CBD 超高层与橘子洲头同框，顺带吹吹江风放空。',
+              tips: ['逛完在地铁「阜埠河站」乘车或打车 15 分钟跨江回河东天心阁。']
+            }
+          ];
+        }
+
+        const tianxinStop = {
+          id: 'd2-3', day: 2, order: day2Morning.length + 1, cat: 'sight', catLabel: '古阁+机位⑥',
+          name: '天心阁（古城墙 + 古今同框机位）', shortName: '天心阁', area: '河东 · 天心区老城',
+          startTime: '14:30', endTime: '16:15', x: 364, y: 306,
+          cost: '公园免费 / 登阁 ¥28–35',
+          transit: state.maoPlan === 'shaoshan'
+            ? '从长沙南站坐地铁2号线换1号线至「南门口/黄兴广场」步行 10 分钟'
+            : '河西江滩打车约 15 分钟直达天心阁',
+          highlights: '长沙现存唯一古城墙遗迹！午后斜阳扫在红墙飞檐与老城街巷上非常有质感，35–85mm 极好拍古今层次反差。',
+          tips: ['日场 08:00–18:00（17:30 停入）；夜场 18:30–22:00。']
+        };
+
+        const teaStop = {
+          id: 'd2-4', day: 2, order: day2Morning.length + 2, cat: 'walk', catLabel: '市井慢时光',
+          name: '东茅街茶馆（老长沙茶桌收官）', shortName: '东茅街茶馆', area: '河东 · 东茅街（近五一/IFS）',
+          startTime: '16:30', endTime: '18:30', x: 356, y: 230,
+          cost: '人均 ¥15–35',
+          transit: '从天心阁向北步行 10–15 分钟直达（紧邻地铁五一广场站 10 口）',
+          highlights: '老厂房改造的烟火大茶馆，竹椅方桌、盖碗茶、瓜子与老式点心，慢悠悠坐着看片修图聊两天的收获！紧邻五一广场，逛完直接买手信、回酒店拿行李去机场。',
+          tips: [
+            '营业至 21:00 左右，周末下午人旺可灵活拼桌。',
+            '⚠️ 若周日下午想加看「清水塘毛泽东杨开慧故居」（09:00–17:00，16:30 停入，距此约 5km 打车 15 分钟），请先在 14:30 去清水塘，16:00 后再来茶馆或天心阁夜场！'
+          ]
+        };
+
+        if (state.d2Order === 'tea-first') {
+          teaStop.order = day2Morning.length + 1;
+          teaStop.startTime = '14:30';
+          teaStop.endTime = '16:45';
+          teaStop.transit = state.maoPlan === 'shaoshan'
+            ? '长沙南站坐地铁2号线直达「五一广场站」10口步行 6 分钟'
+            : '河西江滩打车约 15 分钟直达东茅街茶馆';
+
+          tianxinStop.order = day2Morning.length + 2;
+          tianxinStop.startTime = '17:00';
+          tianxinStop.endTime = '19:00';
+          tianxinStop.catLabel = '古城夜游+机位⑥';
+          tianxinStop.transit = '从东茅街茶馆向南步行 12 分钟直达天心阁（赶日落余晖 + 夜场亮灯！）';
+          return [...day1, ...day2Morning, teaStop, tianxinStop];
+        }
+
+        return [...day1, ...day2Morning, tianxinStop, teaStop];
+      }
+
+      function timeToMinutes(hhmm) {
+        const [h, m] = hhmm.split(':').map(Number);
+        return h * 60 + m;
+      }
+
+      function formatDisplayTime(hhmm) {
+        const [h, m] = hhmm.split(':').map(Number);
+        if (h >= 24) return `次日 0${h - 24}:${String(m).padStart(2, '0')}`;
+        return hhmm;
+      }
+
+      function renderMap() {
+        const stops = getActiveStops();
+        const routesLayer = document.getElementById('map-routes-layer');
+        const nodesLayer = document.getElementById('map-nodes-layer');
+        const photoLayer = document.getElementById('map-photo-layer');
+        routesLayer.innerHTML = '';
+        nodesLayer.innerHTML = '';
+        photoLayer.innerHTML = '';
+
+        document.getElementById('shaoshan-badge').style.display = state.maoPlan === 'shaoshan' ? 'block' : 'none';
+        const svgNS = 'http://www.w3.org/2000/svg';
+
+        const d1Dim = state.mapFilter !== 'all' && Number(state.mapFilter) !== 1;
+        const d1Start = stops.find(s => s.id === 'd1-1');
+        if (d1Start) {
+          const airPath = document.createElementNS(svgNS, 'path');
+          airPath.setAttribute('d', `M 392 95 Q 382 126 ${d1Start.x + 8} ${d1Start.y - 8}`);
+          airPath.setAttribute('fill', 'none');
+          airPath.setAttribute('stroke', 'var(--chart-1)');
+          airPath.setAttribute('stroke-width', '1.8');
+          airPath.setAttribute('stroke-dasharray', '4 3');
+          airPath.setAttribute('class', `route-path${d1Dim ? ' dimmed' : ''}`);
+          routesLayer.appendChild(airPath);
+        }
+
+        [1, 2].forEach(day => {
+          const dayStops = stops.filter(s => s.day === day);
+          const colorVar = day === 1 ? 'var(--chart-1)' : 'var(--chart-2)';
+          const markerId = day === 1 ? 'url(#arrow-d1)' : 'url(#arrow-d2)';
+          const isDimmed = state.mapFilter !== 'all' && Number(state.mapFilter) !== day;
+
+          for (let i = 0; i < dayStops.length - 1; i++) {
+            const a = dayStops[i];
+            const b = dayStops[i + 1];
+            const mx = (a.x + b.x) / 2 + (day === 1 ? -12 : 12);
+            const my = (a.y + b.y) / 2;
+            const path = document.createElementNS(svgNS, 'path');
+            path.setAttribute('d', `M ${a.x} ${a.y} Q ${mx} ${my} ${b.x} ${b.y}`);
+            path.setAttribute('fill', 'none');
+            path.setAttribute('stroke', colorVar);
+            path.setAttribute('stroke-width', isDimmed ? '1.5' : '2.4');
+            if (day === 2) path.setAttribute('stroke-dasharray', '6 4');
+            path.setAttribute('marker-mid', markerId);
+            path.setAttribute('class', `route-path${isDimmed ? ' dimmed' : ''}`);
+            routesLayer.appendChild(path);
+          }
+        });
+
+        const labelOffsets = {
+          'd1-1': [16, 4, 'start'],
+          'd1-2': [16, -6, 'start'],
+          'd1-3': [0, -18, 'middle'],
+          'd1-4': [16, 4, 'start'],
+          'd1-5': [16, 12, 'start'],
+          'd1-6': [-16, -12, 'end'],
+          'd1-7': state.nightStyle === 'river' ? [-16, 4, 'end'] : [16, 4, 'start'],
+          'd2-1': state.maoPlan === 'shaoshan' ? [16, 4, 'start'] : [0, -18, 'middle'],
+          'd2-2': [-16, 18, 'end'],
+          'd2-3': [16, 4, 'start'],
+          'd2-4': [16, 4, 'start']
+        };
+
+        stops.forEach(stop => {
+          const isDimmed = state.mapFilter !== 'all' && Number(state.mapFilter) !== stop.day;
+          const isSelected = state.selectedStopId === stop.id;
+          const isDone = Boolean(state.doneStops[stop.id]);
+          const colorVar = stop.day === 1 ? 'var(--chart-1)' : 'var(--chart-2)';
+
+          const g = document.createElementNS(svgNS, 'g');
+          g.setAttribute('class', `map-node${isDimmed ? ' dimmed' : ''}${isSelected ? ' active' : ''}`);
+          g.setAttribute('tabindex', '0');
+          g.setAttribute('role', 'button');
+          g.setAttribute('aria-label', `Day ${stop.day} 第${stop.order}站：${stop.name}`);
+
+          if (isSelected) {
+            const ring = document.createElementNS(svgNS, 'circle');
+            ring.setAttribute('cx', stop.x);
+            ring.setAttribute('cy', stop.y);
+            ring.setAttribute('r', '14');
+            ring.setAttribute('fill', colorVar);
+            ring.setAttribute('opacity', '0.24');
+            ring.setAttribute('class', 'pulse-circle');
+            g.appendChild(ring);
+          }
+
+          const circle = document.createElementNS(svgNS, 'circle');
+          circle.setAttribute('cx', stop.x);
+          circle.setAttribute('cy', stop.y);
+          circle.setAttribute('r', isSelected ? '13' : '11');
+          circle.setAttribute('fill', isDone ? 'var(--success)' : colorVar);
+          circle.setAttribute('stroke', 'var(--card)');
+          circle.setAttribute('stroke-width', isSelected ? '3' : '2');
+          circle.setAttribute('class', 'node-dot');
+          g.appendChild(circle);
+
+          const num = document.createElementNS(svgNS, 'text');
+          num.setAttribute('x', stop.x);
+          num.setAttribute('y', stop.y + 4);
+          num.setAttribute('fill', '#ffffff');
+          num.setAttribute('font-size', '12');
+          num.setAttribute('font-weight', '700');
+          num.setAttribute('text-anchor', 'middle');
+          num.textContent = isDone ? '✓' : `${stop.order}`;
+          g.appendChild(num);
+
+          const [dx, dy, anchor] = labelOffsets[stop.id] || [16, 4, 'start'];
+          const label = document.createElementNS(svgNS, 'text');
+          label.setAttribute('x', stop.x + dx);
+          label.setAttribute('y', stop.y + dy);
+          label.setAttribute('fill', 'var(--foreground)');
+          label.setAttribute('font-size', '12');
+          label.setAttribute('font-weight', isSelected ? '700' : '500');
+          label.setAttribute('text-anchor', anchor);
+          label.textContent = stop.shortName;
+          g.appendChild(label);
+
+          const onSelect = () => selectStop(stop.id, true);
+          g.addEventListener('click', onSelect);
+          g.addEventListener('keydown', e => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              onSelect();
+            }
+          });
+          nodesLayer.appendChild(g);
+        });
+
+        if (state.showPhotoPins) {
+          PHOTO_SPOTS.forEach((spot, i) => {
+            const isSelected = state.selectedPhotoId === spot.id;
+            const isDimmed = state.mapFilter !== 'all' && Number(state.mapFilter) !== spot.day;
+
+            const g = document.createElementNS(svgNS, 'g');
+            g.setAttribute('class', `photo-pin${isDimmed ? ' dimmed' : ''}`);
+            g.setAttribute('tabindex', '0');
+            g.setAttribute('role', 'button');
+            g.setAttribute('aria-label', `摄影机位 ${i + 1}：${spot.name}，推荐焦段 ${spot.focal}`);
+
+            if (isSelected) {
+              const ring = document.createElementNS(svgNS, 'circle');
+              ring.setAttribute('cx', spot.x);
+              ring.setAttribute('cy', spot.y);
+              ring.setAttribute('r', '13');
+              ring.setAttribute('fill', 'var(--warning)');
+              ring.setAttribute('opacity', '0.28');
+              ring.setAttribute('class', 'pulse-circle');
+              g.appendChild(ring);
+            }
+
+            const diamond = document.createElementNS(svgNS, 'rect');
+            const size = isSelected ? 14 : 11;
+            diamond.setAttribute('x', spot.x - size / 2);
+            diamond.setAttribute('y', spot.y - size / 2);
+            diamond.setAttribute('width', size);
+            diamond.setAttribute('height', size);
+            diamond.setAttribute('rx', '2');
+            diamond.setAttribute('transform', `rotate(45 ${spot.x} ${spot.y})`);
+            diamond.setAttribute('fill', 'var(--warning)');
+            diamond.setAttribute('stroke', 'var(--card)');
+            diamond.setAttribute('stroke-width', isSelected ? '2.5' : '1.5');
+            g.appendChild(diamond);
+
+            if (isSelected || spot.id === 'p7') {
+              const lbl = document.createElementNS(svgNS, 'text');
+              lbl.setAttribute('x', spot.x + (spot.x > 300 ? -12 : 12));
+              lbl.setAttribute('y', spot.y + 4);
+              lbl.setAttribute('fill', 'var(--warning)');
+              lbl.setAttribute('font-size', '12');
+              lbl.setAttribute('font-weight', '600');
+              lbl.setAttribute('text-anchor', spot.x > 300 ? 'end' : 'start');
+              lbl.textContent = spot.shortName;
+              g.appendChild(lbl);
+            }
+
+            const onPick = () => selectPhotoSpot(spot.id, true);
+            g.addEventListener('click', e => { e.stopPropagation(); onPick(); });
+            g.addEventListener('keydown', e => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                onPick();
+              }
+            });
+            photoLayer.appendChild(g);
+          });
+        }
+
+        const visibleStops = state.mapFilter === 'all' ? stops.length : stops.filter(s => s.day === Number(state.mapFilter)).length;
+        document.getElementById('map-status-hint').textContent = state.showPhotoPins
+          ? `${visibleStops} 站 + ${PHOTO_SPOTS.length} 机位`
+          : `当前显示 ${visibleStops} 站`;
+      }
+
+      function renderDayList(day) {
+        const stops = getActiveStops().filter(s => s.day === day);
+        const catFilter = day === 1 ? state.dayCatFilter[1] : 'all';
+        const filtered = catFilter === 'all' ? stops : stops.filter(s => s.cat === catFilter);
+        const container = document.getElementById(`day${day}-accordion`);
+
+        const openIds = new Set(
+          Array.from(container.querySelectorAll('details[open]')).map(d => d.dataset.stopId)
+        );
+        container.innerHTML = '';
+
+        filtered.forEach((stop, idx) => {
+          const isDone = Boolean(state.doneStops[stop.id]);
+          const isSelected = state.selectedStopId === stop.id;
+          const colorVar = stop.day === 1 ? 'var(--chart-1)' : 'var(--chart-2)';
+
+          const details = document.createElement('details');
+          details.dataset.stopId = stop.id;
+          if (openIds.has(stop.id) || isSelected || (openIds.size === 0 && idx === 0 && !state.selectedStopId)) {
+            details.open = true;
+          }
+          if (isSelected) details.classList.add('is-highlighted');
+          if (isDone) details.classList.add('is-done');
+
+          const summary = document.createElement('summary');
+          summary.innerHTML = `
+            <div class="summary-row">
+              <div class="summary-left">
+                <span class="stop-num tabular-nums" style="background-color: ${isDone ? 'var(--success)' : colorVar};">
+                  ${stop.day}-${stop.order}
+                </span>
+                <span class="stop-title${isDone ? ' done' : ''}">${stop.name}</span>
+              </div>
+              <div class="summary-right">
+                <span class="cat-tag">${stop.catLabel}</span>
+                <span class="time-text tabular-nums">${formatDisplayTime(stop.startTime)}–${formatDisplayTime(stop.endTime)}</span>
+              </div>
+            </div>
+          `;
+
+          const body = document.createElement('div');
+          body.className = 'stop-body';
+          body.innerHTML = `
+            <div class="meta-row">
+              <span><strong>片区：</strong>${stop.area}</span>
+              <span><strong>交通：</strong>${stop.transit}</span>
+              <span><strong>费用：</strong>${stop.cost}</span>
+            </div>
+            <p>${stop.highlights}</p>
+            <ul class="tips-list">
+              ${stop.tips.map(t => `<li>${t}</li>`).join('')}
+            </ul>
+            <div class="stop-footer">
+              <label class="check-label">
+                <input type="checkbox" class="stop-done-cb" data-stop-id="${stop.id}" ${isDone ? 'checked' : ''} />
+                标记已打卡
+              </label>
+              <button type="button" class="btn btn-sm locate-btn" data-stop-id="${stop.id}">
+                在左侧地图高亮定位
+              </button>
+            </div>
+          `;
+
+          details.appendChild(summary);
+          details.appendChild(body);
+          container.appendChild(details);
+        });
+
+        container.querySelectorAll('.stop-done-cb').forEach(cb => {
+          cb.addEventListener('change', e => {
+            state.doneStops[e.target.dataset.stopId] = e.target.checked;
+            persist();
+            updateProgress();
+            renderMap();
+            renderDayList(day);
+          });
+        });
+
+        container.querySelectorAll('.locate-btn').forEach(btn => {
+          btn.addEventListener('click', e => selectStop(e.target.dataset.stopId, false));
+        });
+
+        syncToggleAllButton(container);
+      }
+
+      function renderPhotoSpots() {
+        const list = document.getElementById('photo-spots-list');
+        const filtered = state.photoFilter === 'all'
+          ? PHOTO_SPOTS
+          : PHOTO_SPOTS.filter(p => p.tags.includes(state.photoFilter));
+
+        list.innerHTML = '';
+        const tagLabelMap = { tele: '长焦压缩', blue: '日落/蓝调', ancient: '古今同框', aerial: '高空全景' };
+
+        filtered.forEach(spot => {
+          const isSel = state.selectedPhotoId === spot.id;
+          const card = document.createElement('div');
+          card.dataset.photoId = spot.id;
+          card.className = `photo-card${isSel ? ' is-highlighted' : ''}`;
+          card.innerHTML = `
+            <div class="photo-card-head">
+              <div style="display: flex; flex-direction: column; gap: 3px;">
+                <div class="pill-row">
+                  <span class="stop-num" style="background-color: var(--warning);">机位 ${PHOTO_SPOTS.indexOf(spot) + 1}</span>
+                  <span class="photo-title">${spot.name}</span>
+                </div>
+                <div class="muted">${spot.inRoute} · <strong>最佳时段：</strong>${spot.bestTime}</div>
+              </div>
+              <button type="button" class="btn btn-sm photo-locate-btn" data-photo-id="${spot.id}">地图定位</button>
+            </div>
+            <div class="pill-row">
+              <span class="focal-badge">推荐焦段：${spot.focal}</span>
+              ${spot.tags.map(t => `<span class="cat-tag">${tagLabelMap[t]}</span>`).join('')}
+            </div>
+            <p>${spot.composition}</p>
+          `;
+          list.appendChild(card);
+        });
+
+        list.querySelectorAll('.photo-locate-btn').forEach(btn => {
+          btn.addEventListener('click', e => selectPhotoSpot(e.target.dataset.photoId, false));
+        });
+      }
+
+      function renderGantt() {
+        const stops = getActiveStops();
+        const container = document.getElementById('gantt-container');
+        container.innerHTML = '';
+
+        const minMin = 7.5 * 60;
+        const maxMin = 25 * 60;
+        const span = maxMin - minMin;
+
+        const catColor = {
+          transit: 'var(--chart-5)',
+          sight: 'var(--chart-1)',
+          food: 'var(--chart-3)',
+          night: 'var(--chart-4)',
+          walk: 'var(--chart-2)'
+        };
+
+        const markers = [
+          { min: 17 * 60 + 32, color: 'var(--warning)', label: '17:32日落' },
+          { min: 18 * 60, color: 'var(--primary)', label: '18:00江阁' },
+          { min: 19 * 60 + 30, color: 'var(--chart-4)', label: '19:30灯光秀' }
+        ];
+
+        const axis = document.createElement('div');
+        axis.className = 'gantt-axis tabular-nums';
+        [8, 10, 12, 14, 16, 18, 20, 22, 24].forEach(h => {
+          const pct = ((h * 60 - minMin) / span) * 100;
+          const tick = document.createElement('span');
+          tick.style.position = 'absolute';
+          tick.style.left = `${pct}%`;
+          tick.style.transform = 'translateX(-50%)';
+          tick.textContent = h === 24 ? '00:00' : `${String(h).padStart(2, '0')}:00`;
+          axis.appendChild(tick);
+        });
+        container.appendChild(axis);
+
+        [1, 2].forEach(day => {
+          const dayStops = stops.filter(s => s.day === day);
+          const wrap = document.createElement('div');
+          wrap.style.display = 'flex';
+          wrap.style.flexDirection = 'column';
+          wrap.style.gap = '6px';
+
+          const header = document.createElement('div');
+          header.className = 'panel-bar';
+          header.style.fontSize = '12px';
+          header.innerHTML = `
+            <strong>${day === 1 ? 'Day 1 · 周六 11/28（含日落 + 蓝调 + 深夜夜生活）' : (state.maoPlan === 'shaoshan' ? 'Day 2 · 周日 11/29（韶山高铁故居 + 天心阁/茶馆）' : 'Day 2 · 周日 11/29（岳麓山红枫 + 江滩 + 天心阁/茶馆）')}</strong>
+            <span class="tabular-nums muted">${formatDisplayTime(dayStops[0].startTime)} – ${formatDisplayTime(dayStops[dayStops.length - 1].endTime)}</span>
+          `;
+          wrap.appendChild(header);
+
+          const track = document.createElement('div');
+          track.className = 'gantt-track';
+
+          markers.forEach(mk => {
+            if (day === 2 && mk.min > 18 * 60) return;
+            const pct = ((mk.min - minMin) / span) * 100;
+            const line = document.createElement('div');
+            line.style.position = 'absolute';
+            line.style.left = `${pct}%`;
+            line.style.top = '0';
+            line.style.bottom = '0';
+            line.style.borderLeft = `1.5px dashed ${mk.color}`;
+            line.style.zIndex = '5';
+            line.style.pointerEvents = 'none';
+            line.title = mk.label;
+            track.appendChild(line);
+          });
+
+          dayStops.forEach(stop => {
+            const sMin = Math.max(minMin, timeToMinutes(stop.startTime));
+            const eMin = Math.min(maxMin, timeToMinutes(stop.endTime));
+            const leftPct = ((sMin - minMin) / span) * 100;
+            const widthPct = Math.max(4.5, ((eMin - sMin) / span) * 100);
+
+            const block = document.createElement('button');
+            block.type = 'button';
+            block.className = 'gantt-block';
+            block.style.left = `${leftPct}%`;
+            block.style.width = `${widthPct}%`;
+            block.style.backgroundColor = catColor[stop.cat] || 'var(--chart-2)';
+            block.title = `${formatDisplayTime(stop.startTime)}–${formatDisplayTime(stop.endTime)} ${stop.name}`;
+            block.innerHTML = `
+              <div class="truncate" style="font-size: 12px; font-weight: 600; line-height: 1.25;">${stop.shortName}</div>
+              <div class="truncate tabular-nums" style="font-size: 12px; opacity: 0.9;">${stop.startTime}</div>
+            `;
+            block.addEventListener('click', () => selectStop(stop.id, true));
+            track.appendChild(block);
+          });
+
+          wrap.appendChild(track);
+          container.appendChild(wrap);
+        });
+      }
+
+      const CHECKLIST_ITEMS = [
+        { id: 'c1', urgent: true,  title: '预约「橘子洲（周六下午）+ 岳麓山（周日上午）」', desc: '小程序「岳麓山橘子洲旅游区」· 提前3天 00:00 放票，带身份证原件。' },
+        { id: 'c2', urgent: true,  title: '红色地标预约：第一师范 / 清水塘 / 或「天下韶山」', desc: '市区顺路版提前关注第一师范预约；去清水塘（16:30 停入）在「中国共产党长沙历史馆」预约；韶山版须在「天下韶山」约故居 + 订早班高铁。' },
+        { id: 'c3', urgent: false, title: '摄影装备：广角 + 70-200mm 长焦 + 三脚架 + CPL/ND', desc: '恰同学日落、飞来石/云麓宫与河西江滩极度吃长焦；CPL 消江面与溪水反光，三脚架+ND 拍杜甫江阁车轨与拉丝湘江。' },
+        { id: 'c4', urgent: false, title: '锁定五一/黄兴/湘江中路酒店（周六夜生活步行回）', desc: '周六深夜解放西极难打车，住核心区步行回酒店幸福感飙升！' },
+        { id: 'c5', urgent: false, title: '开通长沙地铁电子乘车码（支付宝/微信）', desc: '机场 6 号线、橘子洲 2 号线、碧沙湖/湖大 4 号线一码直通。' },
+        { id: 'c6', urgent: false, title: '周六 10:35 & 20:30 线上提前取号干饭', desc: '中午热门湘菜馆（笨萝卜/费大厨）与深夜盟重烧烤提前取号免排队。' },
+        { id: 'c7', urgent: false, title: '防风保暖外套 + 舒适运动鞋 + 相机备用电池', desc: '江边日落与夜拍风大低温耗电快，多备一块电池。' }
+      ];
+
+      function renderChecklist() {
+        const container = document.getElementById('checklist-container');
+        container.innerHTML = '';
+        let doneCount = 0;
+
+        CHECKLIST_ITEMS.forEach(item => {
+          const checked = Boolean(state.doneChecklist[item.id]);
+          if (checked) doneCount++;
+          const row = document.createElement('label');
+          row.className = 'checklist-row';
+          row.innerHTML = `
+            <input type="checkbox" style="margin-top: 2px;" data-check-id="${item.id}" ${checked ? 'checked' : ''} />
+            <div style="flex: 1; display: flex; flex-direction: column; gap: 2px;">
+              <div class="pill-row">
+                <strong style="${checked ? 'text-decoration: line-through; opacity: 0.7;' : ''}">${item.title}</strong>
+                ${item.urgent ? `<span class="urgent-pill">今日优先</span>` : ''}
+              </div>
+              <p class="muted">${item.desc}</p>
+            </div>
+          `;
+          container.appendChild(row);
+        });
+
+        container.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+          cb.addEventListener('change', e => {
+            state.doneChecklist[e.target.dataset.checkId] = e.target.checked;
+            persist();
+            renderChecklist();
+          });
+        });
+
+        document.getElementById('checklist-count').textContent = `${doneCount} / ${CHECKLIST_ITEMS.length} 完成`;
+      }
+
+      function renderBudget() {
+        const hotel = Number(document.getElementById('opt-hotel').value);
+        const food = Number(document.getElementById('opt-food').value);
+        const tickets =
+          (document.getElementById('opt-train').checked ? 40 : 0) +
+          (document.getElementById('opt-shuyuan').checked ? 40 : 0) +
+          (document.getElementById('opt-cable').checked ? 35 : 0) +
+          (document.getElementById('opt-tianxin').checked ? 32 : 0);
+        const transit = 45 +
+          (document.getElementById('opt-airport').checked ? 50 : 0) +
+          (document.getElementById('opt-shaoshan-rail').checked ? 80 : 0);
+
+        const total = hotel + food + tickets + transit;
+        document.getElementById('budget-total').textContent = `¥ ${total}`;
+
+        const items = [
+          { label: '住宿(1晚人均)', val: hotel, color: 'var(--chart-2)' },
+          { label: '美食+夜生活', val: food, color: 'var(--chart-1)' },
+          { label: '门票/小交通', val: tickets, color: 'var(--chart-3)' },
+          { label: '机场/城际/打车', val: transit, color: 'var(--chart-5)' }
+        ];
+
+        const bar = document.getElementById('budget-bar');
+        const legend = document.getElementById('budget-legend');
+        bar.innerHTML = '';
+        legend.innerHTML = '';
+
+        items.forEach(it => {
+          if (it.val <= 0) return;
+          const pct = (it.val / total) * 100;
+          const seg = document.createElement('div');
+          seg.style.width = `${pct}%`;
+          seg.style.backgroundColor = it.color;
+          seg.title = `${it.label}: ¥${it.val}`;
+          bar.appendChild(seg);
+
+          const leg = document.createElement('span');
+          leg.className = 'legend-item';
+          leg.innerHTML = `<span class="dot" style="border-radius: 2px; background-color:${it.color}"></span>${it.label} ¥${it.val}`;
+          legend.appendChild(leg);
+        });
+      }
+
+      function updateProgress() {
+        const stops = getActiveStops();
+        const done = stops.filter(s => state.doneStops[s.id]).length;
+        document.getElementById('progress-text').textContent = `${done} / ${stops.length}`;
+
+        document.getElementById('mao-note').innerHTML = state.maoPlan === 'city'
+          ? '韶山往返需 5–6 小时太赶；周六顺路逛<strong>湖南第一师范旧址</strong>（就在恰同学广场旁走 10 分），零折返！'
+          : '已切换为<strong>周日早 07:30 高铁去韶山</strong>：需置换掉岳麓山与江滩公园，下午 14:00 回市区接天心阁与茶馆。';
+
+        const nightNotes = {
+          bar: '坡子街吃完走路 5–8 分钟直达<strong>解放西路</strong>（嗨吧/精酿）或<strong>化龙池</strong>（老街民谣清吧）。',
+          food: '打车 10 分钟冲<strong>冬瓜山美食街</strong>（盟重烧烤、丹丹热卤、猪油拌粉、冬瓜山肉肠）。',
+          river: '过江打车 15 分钟冲河西<strong>渔人码头</strong>：江边小龙虾+驻唱，顺手架脚架拍河东灯光秀大片！'
+        };
+        document.getElementById('night-note').innerHTML = nightNotes[state.nightStyle];
+
+        if (state.maoPlan === 'shaoshan') {
+          document.getElementById('day2-heading').textContent = state.d2Order === 'tianxin-first'
+            ? '周日：高铁韶山毛泽东故居 → 回市区天心阁 → 东茅街茶馆'
+            : '周日：高铁韶山毛泽东故居 → 东茅街茶馆 → 天心阁夜游';
+          document.getElementById('day2-summary').textContent = '早 07:30 赴韶山往返约 6 小时，下午回老城慢逛收官（记得提前在「天下韶山」预约）';
+        } else {
+          document.getElementById('day2-heading').textContent = state.d2Order === 'tianxin-first'
+            ? '周日：岳麓山/飞来石/云麓宫 · 江滩公园 · 天心阁 → 东茅街茶馆'
+            : '周日：岳麓山/飞来石/云麓宫 · 江滩公园 · 东茅街茶馆 → 天心阁夜游';
+          document.getElementById('day2-summary').textContent = '河西赏红枫+高空古今机位+江滩吹风，下午跨江回河东逛天心阁与东茅街茶馆';
+        }
+      }
+
+      function selectStop(stopId, switchTabAndScroll) {
+        const stops = getActiveStops();
+        const stop = stops.find(s => s.id === stopId);
+        if (!stop) return;
+
+        state.selectedStopId = stopId;
+        state.selectedPhotoId = null;
+        if (state.mapFilter !== 'all' && Number(state.mapFilter) !== stop.day) {
+          state.mapFilter = 'all';
+          syncSegmentedButtons('[data-map-filter]', 'all', 'mapFilter');
+        }
+
+        document.getElementById('spot-badge').textContent = `Day ${stop.day} · 第 ${stop.order} 站 · ${stop.name}`;
+        document.getElementById('spot-time').textContent = `${formatDisplayTime(stop.startTime)}–${formatDisplayTime(stop.endTime)}`;
+        document.getElementById('spot-desc').textContent = `${stop.transit}。${stop.highlights}`;
+
+        if (switchTabAndScroll) {
+          const targetTabId = stop.day === 1 ? 'tab-day1' : 'tab-day2';
+          activateTab(document.getElementById(targetTabId), false);
+          if (stop.day === 1 && state.dayCatFilter[1] !== 'all' && state.dayCatFilter[1] !== stop.cat) {
+            state.dayCatFilter[1] = 'all';
+            document.querySelectorAll('.filter-pill[data-day="1"]').forEach(btn => {
+              btn.setAttribute('aria-pressed', btn.dataset.cat === 'all' ? 'true' : 'false');
+            });
+          }
+        }
+
+        renderMap();
+        renderDayList(1);
+        renderDayList(2);
+        renderPhotoSpots();
+
+        if (switchTabAndScroll) {
+          const targetEl = document.querySelector(`details[data-stop-id="${stopId}"]`);
+          if (targetEl) {
+            targetEl.open = true;
+            targetEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        }
+      }
+
+      function selectPhotoSpot(photoId, switchTabAndScroll) {
+        const spot = PHOTO_SPOTS.find(p => p.id === photoId);
+        if (!spot) return;
+
+        state.selectedPhotoId = photoId;
+        state.selectedStopId = null;
+        if (!state.showPhotoPins) {
+          state.showPhotoPins = true;
+          updatePhotoPinBtn();
+          syncUrlParams();
+        }
+
+        document.getElementById('spot-badge').textContent = `摄影机位 · ${spot.name}`;
+        document.getElementById('spot-time').textContent = spot.focal;
+        document.getElementById('spot-desc').textContent = `【${spot.bestTime}】${spot.composition}`;
+
+        if (switchTabAndScroll) {
+          activateTab(document.getElementById('tab-photo'), false);
+          if (state.photoFilter !== 'all' && !spot.tags.includes(state.photoFilter)) {
+            state.photoFilter = 'all';
+            document.querySelectorAll('[data-photo-filter]').forEach(btn => {
+              btn.setAttribute('aria-pressed', btn.dataset.photoFilter === 'all' ? 'true' : 'false');
+            });
+          }
+        }
+
+        renderMap();
+        renderPhotoSpots();
+
+        if (switchTabAndScroll) {
+          const card = document.querySelector(`.photo-card[data-photo-id="${photoId}"]`);
+          if (card) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      }
+
+      // Accessible Tabs Controller
+      const tablist = document.querySelector('[role="tablist"]');
+      const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+      const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+      function activateTab(selectedTab, shouldFocus = false) {
+        if (!selectedTab) return;
+        state.activeTabKey = selectedTab.dataset.tabkey || 'day1';
+
+        for (const tab of tabs) {
+          const isSel = tab === selectedTab;
+          tab.setAttribute('aria-selected', String(isSel));
+          tab.toggleAttribute('focusgroupstart', isSel);
+          if (!Object.hasOwn(HTMLElement.prototype, 'focusGroup')) {
+            tab.tabIndex = isSel ? 0 : -1;
+          }
+        }
+
+        const panelId = selectedTab.dataset.panel;
+        for (const panel of panels) {
+          const isTarget = panel.id === panelId;
+          if (isTarget) {
+            panel.hidden = false;
+            panel.tabIndex = 0;
+          } else {
+            panel.hidden = 'until-found';
+            panel.removeAttribute('tabindex');
+          }
+        }
+
+        try {
+          selectedTab.scrollIntoView({ block: 'nearest', inline: 'nearest', container: 'nearest' });
+        } catch (_) {
+          selectedTab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+        }
+
+        syncUrlParams();
+        if (shouldFocus) selectedTab.focus();
+      }
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => activateTab(tab, false));
+        tab.addEventListener('focus', () => {
+          if (tab.getAttribute('aria-selected') !== 'true') activateTab(tab, false);
+        });
+      });
+
+      if (!Object.hasOwn(HTMLElement.prototype, 'focusGroup')) {
+        tabs.forEach((tab, idx) => {
+          tab.tabIndex = tab.getAttribute('aria-selected') === 'true' ? 0 : -1;
+          tab.addEventListener('keydown', e => {
+            let nextIdx = null;
+            if (e.key === 'ArrowRight') nextIdx = (idx + 1) % tabs.length;
+            else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + tabs.length) % tabs.length;
+            else if (e.key === 'Home') nextIdx = 0;
+            else if (e.key === 'End') nextIdx = tabs.length - 1;
+            if (nextIdx !== null) {
+              e.preventDefault();
+              activateTab(tabs[nextIdx], true);
+            }
+          });
+        });
+      }
+
+      panels.forEach(panel => {
+        panel.addEventListener('beforematch', () => {
+          const tab = tabs.find(t => t.dataset.panel === panel.id);
+          if (tab) activateTab(tab, false);
+        });
+      });
+
+      // Expand/Collapse All button (Invoker Commands + click fallback)
+      function toggleAccordionAll(targetId, sourceBtn) {
+        const container = document.getElementById(targetId);
+        if (!container) return;
+        const expand = sourceBtn.getAttribute('aria-expanded') !== 'true';
+        for (const details of container.querySelectorAll(':scope > details')) {
+          details.open = expand;
+        }
+        syncToggleAllButton(container);
+      }
+
+      function syncToggleAllButton(container) {
+        const btn = document.querySelector(`[commandfor="${container.id}"][command="--toggle-all"]`);
+        if (!btn) return;
+        const items = Array.from(container.querySelectorAll(':scope > details'));
+        const allOpen = items.length > 0 && items.every(d => d.open);
+        btn.setAttribute('aria-expanded', String(allOpen));
+      }
+
+      if (Object.hasOwn(HTMLButtonElement.prototype, 'commandForElement')) {
+        document.addEventListener('command', event => {
+          if (event.command !== '--toggle-all') return;
+          toggleAccordionAll(event.target.id, event.source);
+        }, { capture: true });
+      } else {
+        document.querySelectorAll('[command="--toggle-all"]').forEach(btn => {
+          btn.addEventListener('click', () => toggleAccordionAll(btn.getAttribute('commandfor'), btn));
+        });
+      }
+
+      document.addEventListener('toggle', event => {
+        if (event.target.matches('.stop-accordion > details')) {
+          syncToggleAllButton(event.target.parentElement);
+        }
+      }, { capture: true });
+
+      function syncSegmentedButtons(selector, activeVal, dataKey) {
+        document.querySelectorAll(selector).forEach(btn => {
+          btn.setAttribute('aria-pressed', btn.dataset[dataKey] === activeVal ? 'true' : 'false');
+        });
+      }
+
+      function updatePhotoPinBtn() {
+        const btn = document.getElementById('btn-toggle-photo');
+        btn.setAttribute('aria-pressed', String(state.showPhotoPins));
+        btn.textContent = state.showPhotoPins ? '机位: 开' : '机位: 关';
+        btn.style.borderColor = state.showPhotoPins ? 'var(--warning)' : 'var(--border)';
+      }
+
+      // Share URL Copy Button (with WeChat/in-app browser fallback)
+      const shareBtn = document.getElementById('btn-share-link');
+      let shareResetTimer = null;
+      shareBtn.addEventListener('click', async () => {
+        syncUrlParams();
+        const shareUrl = window.location.href;
+        let copied = false;
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(shareUrl);
+            copied = true;
+          }
+        } catch (_) {}
+
+        if (!copied) {
+          const ta = document.createElement('textarea');
+          ta.value = shareUrl;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try { copied = document.execCommand('copy'); } catch (_) {}
+          document.body.removeChild(ta);
+        }
+
+        shareBtn.textContent = copied ? '已复制分享链接 ✓' : '请从地址栏复制链接';
+        if (shareResetTimer) clearTimeout(shareResetTimer);
+        shareResetTimer = setTimeout(() => {
+          shareBtn.textContent = '复制当前方案链接';
+        }, 2200);
+      });
+
+      // Decision Control Listeners
+      document.querySelectorAll('[data-mao]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.maoPlan = btn.dataset.mao;
+          syncSegmentedButtons('[data-mao]', state.maoPlan, 'mao');
+          document.getElementById('opt-shaoshan-rail').checked = state.maoPlan === 'shaoshan';
+          document.getElementById('opt-shuyuan').checked = state.maoPlan === 'city';
+          document.getElementById('opt-cable').checked = state.maoPlan === 'city';
+          syncUrlParams();
+          updateProgress();
+          renderMap();
+          renderDayList(1);
+          renderDayList(2);
+          renderGantt();
+          renderBudget();
+        });
+      });
+
+      document.querySelectorAll('[data-night]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.nightStyle = btn.dataset.night;
+          syncSegmentedButtons('[data-night]', state.nightStyle, 'night');
+          syncUrlParams();
+          updateProgress();
+          renderMap();
+          renderDayList(1);
+          renderGantt();
+          if (state.selectedStopId === 'd1-7') selectStop('d1-7', false);
+        });
+      });
+
+      document.querySelectorAll('[data-d2order]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.d2Order = btn.dataset.d2order;
+          syncSegmentedButtons('[data-d2order]', state.d2Order, 'd2order');
+          syncUrlParams();
+          updateProgress();
+          renderMap();
+          renderDayList(2);
+          renderGantt();
+        });
+      });
+
+      document.querySelectorAll('[data-map-filter]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.mapFilter = btn.dataset.mapFilter;
+          syncSegmentedButtons('[data-map-filter]', state.mapFilter, 'mapFilter');
+          renderMap();
+        });
+      });
+
+      document.getElementById('btn-toggle-photo').addEventListener('click', () => {
+        state.showPhotoPins = !state.showPhotoPins;
+        updatePhotoPinBtn();
+        syncUrlParams();
+        renderMap();
+      });
+
+      document.querySelectorAll('.filter-pill[data-day="1"]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.dayCatFilter[1] = btn.dataset.cat;
+          document.querySelectorAll('.filter-pill[data-day="1"]').forEach(b => {
+            b.setAttribute('aria-pressed', b.dataset.cat === state.dayCatFilter[1] ? 'true' : 'false');
+          });
+          renderDayList(1);
+        });
+      });
+
+      document.querySelectorAll('[data-photo-filter]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.photoFilter = btn.dataset.photoFilter;
+          document.querySelectorAll('[data-photo-filter]').forEach(b => {
+            b.setAttribute('aria-pressed', b.dataset.photoFilter === state.photoFilter ? 'true' : 'false');
+          });
+          renderPhotoSpots();
+        });
+      });
+
+      // Route Walkthrough Animation
+      let animTimer = null;
+      const playBtn = document.getElementById('btn-play-route');
+      const traveler = document.getElementById('traveler-marker');
+
+      function stopAnimation() {
+        if (animTimer) clearInterval(animTimer);
+        animTimer = null;
+        state.animating = false;
+        traveler.style.display = 'none';
+        playBtn.textContent = '▶ 演示';
+      }
+
+      playBtn.addEventListener('click', () => {
+        if (state.animating) {
+          stopAnimation();
+          return;
+        }
+        const stops = getActiveStops().filter(s =>
+          state.mapFilter === 'all' ? true : s.day === Number(state.mapFilter)
+        );
+        if (!stops.length) return;
+
+        state.animating = true;
+        playBtn.textContent = '■ 停止';
+        let idx = 0;
+
+        const step = () => {
+          const cur = stops[idx];
+          traveler.style.display = 'block';
+          traveler.setAttribute('transform', `translate(${cur.x}, ${cur.y})`);
+          selectStop(cur.id, false);
+          idx++;
+          if (idx >= stops.length) {
+            setTimeout(stopAnimation, 1200);
+          }
+        };
+
+        step();
+        animTimer = setInterval(() => {
+          if (idx < stops.length) step();
+        }, 1250);
+      });
+
+      ['opt-hotel', 'opt-food', 'opt-train', 'opt-shuyuan', 'opt-cable', 'opt-tianxin', 'opt-shaoshan-rail', 'opt-airport'].forEach(id => {
+        document.getElementById(id).addEventListener('change', renderBudget);
+      });
+
+      // Boot sequence: hydrate from URL -> sync UI buttons -> render
+      hydrateFromUrl();
+      syncSegmentedButtons('[data-mao]', state.maoPlan, 'mao');
+      syncSegmentedButtons('[data-night]', state.nightStyle, 'night');
+      syncSegmentedButtons('[data-d2order]', state.d2Order, 'd2order');
+      updatePhotoPinBtn();
+      document.getElementById('opt-shaoshan-rail').checked = state.maoPlan === 'shaoshan';
+      document.getElementById('opt-shuyuan').checked = state.maoPlan === 'city';
+      document.getElementById('opt-cable').checked = state.maoPlan === 'city';
+
+      const initialTab = tabs.find(t => t.dataset.tabkey === state.activeTabKey) || tabs[0];
+      activateTab(initialTab, false);
+
+      updateProgress();
+      renderMap();
+      renderDayList(1);
+      renderDayList(2);
+      renderPhotoSpots();
+      renderGantt();
+      renderChecklist();
+      renderBudget();
+    })();
+  </script>
+</body>
+</html>
