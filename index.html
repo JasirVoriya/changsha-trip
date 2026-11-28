@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-theme="auto">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
   <title>长沙 2 天周末游 · 全联动行程地图与随身导游系统（培元桥 4 号口出发）</title>
   <meta name="description" content="2026年11月28日–29日长沙两天周末游全联动交互系统：锚定培元桥地铁站4号口酒店，集成高德实景地图与地铁拓扑图、实时时间顺延与2026开放规则校验、随身中文语音导游精讲、7大城市风光机位与联动账本。" />
@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-mobile-view="trip">
   <div class="app-shell">
 
     <!-- ==================== 1. Hero Header & Linked Control Deck ==================== -->
@@ -18,13 +18,13 @@
       <div class="hero-top">
         <div class="hero-title-group">
           <div class="hero-meta-row">
-            <span class="meta-chip">📅 2026.11.28 周六 – 11.29 周日 · 实况核验版</span>
+            <span class="meta-chip">📅 11.28 周六 – 11.29 周日</span>
             <button type="button" id="btn-jump-hotel" class="meta-chip hotel-chip" title="点击在地图聚焦酒店并查看培元桥枢纽指南">
-              🏨 酒店定位：培元桥地铁站 4号口（1号线·潮宗街旁）
+              🏨 培元桥地铁站 4号口（1号线·潮宗街旁）
             </button>
-            <span class="meta-chip tabular">🌅 日出 07:01 · 日落 17:32 · 江阁亮灯 18:00</span>
+            <span class="meta-chip tabular">🌅 日落 17:32 · 江阁 18:00</span>
           </div>
-          <h1 class="hero-title">长沙 2 天周末游 · 全联动行程作战与随身导游系统</h1>
+          <h1 class="hero-title">长沙 2 天周末游 · 行程地图与随身导游</h1>
           <p class="hero-subtitle">
             所有选项、停留时长、跳过站点、打卡状态、实花账单与语音导游实时联动：自动重算每站接驳路线、校验 2026 真实闭馆/停入/落日窗口，一键切换高德实景地图与地铁拓扑图。
           </p>
@@ -32,13 +32,13 @@
 
         <div class="hero-actions">
           <button type="button" id="btn-start-tour" class="btn btn-guide">
-            🎧 开启全程语音导游
+            🎧 语音导游
           </button>
           <button type="button" id="btn-open-brief" class="btn">
             📋 微信行程单
           </button>
           <button type="button" id="btn-share-link" class="btn btn-primary" aria-live="polite">
-            🔗 复制联动方案链接
+            🔗 分享方案
           </button>
           <button type="button" id="btn-toggle-deck" class="btn btn-icon" title="收起 / 展开联动中控台">
             ⚙️ 收起设置
@@ -49,8 +49,23 @@
         </div>
       </div>
 
-      <!-- 6-Module Reactive System Control Deck -->
-      <div id="control-deck" class="control-deck" aria-label="全系统联动参数中控台">
+      <!-- Mobile 1-Line Active Scheme Trigger -> Slides up Control Sheet -->
+      <button type="button" id="btn-mobile-scheme" class="mobile-scheme-bar" aria-haspopup="dialog" aria-controls="control-deck-drawer">
+        <span id="mobile-scheme-text" class="mobile-scheme-text tabular">2人 · 6转1号线 · 第一师范 · 解放西 · 观光车回南门</span>
+        <span class="mobile-scheme-cta">⚙️ 调整方案 ▾</span>
+      </button>
+
+      <!-- 6-Module Reactive System Control Deck (Inline on Desktop / Bottom Sheet on Mobile) -->
+      <div id="control-deck-drawer" class="control-deck-drawer" role="dialog" aria-label="联动方案参数设置">
+        <div class="control-deck-sheet">
+          <div class="sheet-header">
+            <div class="sheet-handle" aria-hidden="true"></div>
+            <div class="sheet-title-row">
+              <strong style="font-size:15px;">⚙️ 全系统联动方案设置</strong>
+              <button type="button" id="btn-close-sheet" class="btn btn-xs btn-primary">✓ 完成并返回</button>
+            </div>
+          </div>
+          <div id="control-deck" class="control-deck" aria-label="全系统联动参数中控台">
         <!-- Control 1: Travelers & Airport -->
         <div class="ctrl-card">
           <div class="ctrl-head">
@@ -150,6 +165,8 @@
             <button type="button" id="btn-reset-all" class="btn btn-xs">🗑 清空本地记录</button>
           </div>
         </div>
+          </div>
+        </div>
       </div>
     </header>
 
@@ -243,9 +260,12 @@
       <!-- Left Sticky Dual-Mode Map Console -->
       <section class="surface-card map-column" aria-label="长沙实景地理与地铁拓扑双模地图">
         <div class="map-header">
-          <div>
-            <h2 style="font-size:15.5px; font-weight:700;">双模实景地图 &amp; 地铁拓扑作战图</h2>
-            <p class="panel-sub">精准 GCJ-02 实测坐标 · 点击标点联动行程、导游与高德导航</p>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <button type="button" id="btn-map-back" class="btn btn-xs map-back-pill">← 返回刚才页面</button>
+            <div>
+              <h2 style="font-size:15.5px; font-weight:700;">双模实景地图 &amp; 地铁拓扑作战图</h2>
+              <p class="panel-sub">精准 GCJ-02 实测坐标 · 点击标点联动行程、导游与高德导航</p>
+            </div>
           </div>
           <div class="map-toolbar">
             <div class="seg-bar" role="group" aria-label="地图模式切换">
@@ -318,6 +338,9 @@
 
       <!-- Right Multi-View Operations Panel -->
       <section class="surface-card tabs-shell" aria-label="行程作战、随身导游与数据可视化工作台">
+        <!-- Mobile Native Sub-View Segmented Switcher -->
+        <div id="mobile-subbar" class="mobile-subbar" role="group" aria-label="子视图切换"></div>
+
         <div class="tabs-bar" role="tablist" aria-label="功能面板切换">
           <button type="button" class="tab-btn" role="tab" id="tab-day1" data-tab="day1" aria-selected="true">Day 1 · 周六</button>
           <button type="button" class="tab-btn" role="tab" id="tab-day2" data-tab="day2" aria-selected="false">Day 2 · 周日</button>
@@ -500,6 +523,31 @@
       </div>
     </div>
   </div>
+
+  <!-- Mobile Fixed 5-Tab Thumb Navigation Bar -->
+  <nav class="mobile-bottom-nav" aria-label="手机端底部导航">
+    <button type="button" class="mnav-btn" data-mview="trip" aria-current="page">
+      <span class="mnav-icon">📅</span>
+      <span class="mnav-label">行程</span>
+    </button>
+    <button type="button" class="mnav-btn" data-mview="map">
+      <span class="mnav-icon">🗺️</span>
+      <span class="mnav-label">实景地图</span>
+    </button>
+    <button type="button" class="mnav-btn" data-mview="guide">
+      <span class="mnav-icon">🎧</span>
+      <span class="mnav-label">导游</span>
+      <span id="mnav-audio-dot" class="mnav-dot" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="mnav-btn" data-mview="visual">
+      <span class="mnav-icon">📷</span>
+      <span class="mnav-label">机位/轴</span>
+    </button>
+    <button type="button" class="mnav-btn" data-mview="hub">
+      <span class="mnav-icon">🏨</span>
+      <span class="mnav-label">枢纽/账本</span>
+    </button>
+  </nav>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 

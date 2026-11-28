@@ -1704,6 +1704,8 @@
     );
     document.getElementById('audio-wave').classList.toggle('playing', audioState.playing);
     document.getElementById('btn-audio-toggle').textContent = audioState.playing ? '⏸ 暂停' : '▶ 播报';
+    const mDot = document.getElementById('mnav-audio-dot');
+    if (mDot) mDot.classList.toggle('live', audioState.active);
   }
 
   // ==================== 8. Render All Linked Views ====================
@@ -1741,6 +1743,20 @@
     document.getElementById('ctrl-yuelu-hint').textContent = state.maoPlan === 'shaoshan'
       ? '韶山版已置换岳麓山'
       : (state.yueluDescent === 'east-cable' ? '新索道下行¥40(滑道停运)' : '南线车¥20回南门干饭');
+
+    // Sync Mobile 1-Line Active Scheme Summary Bar
+    const mScheme = document.getElementById('mobile-scheme-text');
+    if (mScheme) {
+      const nightNames = { bar: '解放西/清吧', chaozong: '潮宗街微醺', food: '冬瓜山宵夜', river: '渔人码头' };
+      const parts = [
+        `${state.travelers}人`,
+        state.airportMode === 'metro' ? '6转1号线' : '机场打车',
+        state.maoPlan === 'city' ? '第一师范' : '高铁韶山',
+        nightNames[state.nightStyle],
+        `¥${model.budget.plannedPerPerson}/人`
+      ];
+      mScheme.textContent = parts.join(' · ');
+    }
   }
 
   function renderTelemetryAndAlerts() {
@@ -2383,8 +2399,98 @@
     }
   }
 
-  // ==================== 10. Tabs, Animation & WeChat Brief ====================
-  function activateTab(tabKey) {
+  // ==================== 10. Tabs, Mobile View Router, Animation & Brief ====================
+  const isMobileViewport = () => window.innerWidth < 1080;
+  let currentMobileView = 'trip';
+  let prevMobileView = 'trip';
+  let mapOpenedOnceOnMobile = false;
+
+  const TAB_TO_MOBILE_VIEW = {
+    day1: 'trip',
+    day2: 'trip',
+    guide: 'guide',
+    photo: 'visual',
+    gantt: 'visual',
+    hub: 'hub',
+    prep: 'hub'
+  };
+
+  function renderMobileSubbar(view) {
+    const host = document.getElementById('mobile-subbar');
+    if (!host) return;
+    const GROUPS = {
+      trip: [
+        { tab: 'day1', label: 'Day 1 · 周六' },
+        { tab: 'day2', label: 'Day 2 · 周日' }
+      ],
+      visual: [
+        { tab: 'photo', label: '📷 光影 & 机位' },
+        { tab: 'gantt', label: '⏱ 时间轴 & 体力' }
+      ],
+      hub: [
+        { tab: 'hub', label: '🏨 培元桥 & 美食' },
+        { tab: 'prep', label: '✅ 清单 & 账本' }
+      ]
+    };
+    const items = GROUPS[view];
+    if (!items) {
+      host.classList.remove('visible');
+      host.innerHTML = '';
+      return;
+    }
+    host.classList.add('visible');
+    host.innerHTML = `
+      <div class="seg-bar">
+        ${items.map(it => `
+          <button type="button" class="seg-opt" aria-pressed="${state.activeTab === it.tab ? 'true' : 'false'}"
+            onclick="window.__csAction('tab','${it.tab}')">${it.label}</button>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  function setMobileView(view, opts = {}) {
+    const { showBack = false, skipScrollTop = false } = opts;
+    if (view === 'map' && currentMobileView !== 'map') {
+      prevMobileView = currentMobileView;
+    }
+    currentMobileView = view;
+    document.body.dataset.mobileView = view;
+
+    document.querySelectorAll('.mnav-btn[data-mview]').forEach(btn => {
+      if (btn.dataset.mview === view) btn.setAttribute('aria-current', 'page');
+      else btn.removeAttribute('aria-current');
+    });
+
+    const backBtn = document.getElementById('btn-map-back');
+    if (backBtn) backBtn.classList.toggle('visible', view === 'map' && showBack);
+
+    if (view === 'map') {
+      if (state.mapMode === 'topo') {
+        renderTopoSvg();
+      } else if (leafletMap) {
+        setTimeout(() => {
+          leafletMap.invalidateSize();
+          if (!mapOpenedOnceOnMobile) {
+            mapOpenedOnceOnMobile = true;
+            fitMapToRoute();
+          }
+        }, 70);
+      }
+    } else {
+      if (view === 'trip' && !['day1', 'day2'].includes(state.activeTab)) activateTab('day1', { skipMobileSync: true });
+      else if (view === 'guide' && state.activeTab !== 'guide') activateTab('guide', { skipMobileSync: true });
+      else if (view === 'visual' && !['photo', 'gantt'].includes(state.activeTab)) activateTab('photo', { skipMobileSync: true });
+      else if (view === 'hub' && !['hub', 'prep'].includes(state.activeTab)) activateTab('hub', { skipMobileSync: true });
+      renderMobileSubbar(view);
+    }
+
+    if (!skipScrollTop && isMobileViewport()) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }
+
+  function activateTab(tabKey, opts = {}) {
     state.activeTab = tabKey;
     document.querySelectorAll('.tab-btn').forEach(btn => {
       btn.setAttribute('aria-selected', btn.dataset.tab === tabKey ? 'true' : 'false');
@@ -2392,6 +2498,16 @@
     document.querySelectorAll('.tab-panel').forEach(panel => {
       panel.hidden = panel.id !== `panel-${tabKey}`;
     });
+    if (!opts.skipMobileSync) {
+      const mv = TAB_TO_MOBILE_VIEW[tabKey] || 'trip';
+      if (isMobileViewport() || currentMobileView !== 'map') {
+        setMobileView(mv, { skipScrollTop: true });
+      } else {
+        renderMobileSubbar(mv);
+      }
+    } else {
+      renderMobileSubbar(TAB_TO_MOBILE_VIEW[tabKey] || 'trip');
+    }
     syncUrl();
   }
 
@@ -2476,13 +2592,28 @@
     if (action === 'stop') {
       selectStop(arg1, { panMap: true, switchTab: Boolean(arg2), scrollCard: Boolean(arg2) });
     } else if (action === 'locate') {
-      selectStop(arg1, { panMap: true, switchTab: false });
-      document.getElementById('map-viewport').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (isMobileViewport()) {
+        setMobileView('map', { showBack: true, skipScrollTop: false });
+        setTimeout(() => selectStop(arg1, { panMap: true, switchTab: false }), 120);
+      } else {
+        selectStop(arg1, { panMap: true, switchTab: false });
+        document.getElementById('map-viewport').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
     } else if (action === 'photo') {
-      selectPhotoSpot(arg1, { panMap: true, switchTab: true });
+      if (isMobileViewport() && currentMobileView !== 'map' && state.activeTab === 'photo') {
+        setMobileView('map', { showBack: true });
+        setTimeout(() => selectPhotoSpot(arg1, { panMap: true, switchTab: false }), 120);
+      } else {
+        selectPhotoSpot(arg1, { panMap: true, switchTab: true });
+      }
     } else if (action === 'hotel') {
       updateInspectorForHotel();
-      if (leafletMap && state.mapMode !== 'topo') {
+      if (isMobileViewport()) {
+        setMobileView('map', { showBack: true });
+        setTimeout(() => {
+          if (leafletMap && state.mapMode !== 'topo') leafletMap.flyTo([HOTEL.lat, HOTEL.lng], 15, { duration: 0.55 });
+        }, 120);
+      } else if (leafletMap && state.mapMode !== 'topo') {
         leafletMap.flyTo([HOTEL.lat, HOTEL.lng], 15, { duration: 0.55 });
       }
     } else if (action === 'tab') {
@@ -2529,7 +2660,12 @@
         document.querySelectorAll('[data-map-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mapMode === 'gaode' ? 'true' : 'false'));
         applyMapMode();
       }
-      if (leafletMap) {
+      if (isMobileViewport()) {
+        setMobileView('map', { showBack: true });
+        setTimeout(() => {
+          if (leafletMap) leafletMap.flyTo([Number(arg1), Number(arg2)], 16, { duration: 0.6 });
+        }, 120);
+      } else if (leafletMap) {
         leafletMap.flyTo([Number(arg1), Number(arg2)], 16, { duration: 0.6 });
         document.getElementById('map-viewport').scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
@@ -2771,13 +2907,44 @@
       showToast('⬇ 已导出本地配置备份 JSON');
     });
 
-    // Collapsible Control Deck
+    // Collapsible Control Deck (Desktop)
     const deckEl = document.getElementById('control-deck');
     const deckBtn = document.getElementById('btn-toggle-deck');
     deckBtn.addEventListener('click', () => {
       const hidden = deckEl.style.display === 'none';
       deckEl.style.display = hidden ? '' : 'none';
       deckBtn.textContent = hidden ? '⚙️ 收起设置' : '⚙️ 展开设置';
+    });
+
+    // Mobile Bottom Sheet Drawer for 6-Module Control Deck
+    const drawer = document.getElementById('control-deck-drawer');
+    const openSheet = () => {
+      drawer.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    };
+    const closeSheet = () => {
+      drawer.classList.remove('open');
+      document.body.style.overflow = '';
+    };
+    document.getElementById('btn-mobile-scheme').addEventListener('click', openSheet);
+    document.getElementById('btn-close-sheet').addEventListener('click', closeSheet);
+    drawer.addEventListener('click', e => { if (e.target === drawer) closeSheet(); });
+
+    // Mobile Fixed 5-Tab Bottom Navigation
+    document.querySelectorAll('.mnav-btn[data-mview]').forEach(btn => {
+      btn.addEventListener('click', () => setMobileView(btn.dataset.mview, { showBack: false }));
+    });
+
+    // Mobile Map Back Pill
+    document.getElementById('btn-map-back').addEventListener('click', () => {
+      setMobileView(prevMobileView || 'trip', { showBack: false });
+    });
+
+    // Re-fit Leaflet map on orientation/viewport changes
+    window.addEventListener('resize', () => {
+      if (leafletMap && (!isMobileViewport() || currentMobileView === 'map')) {
+        setTimeout(() => leafletMap.invalidateSize(), 100);
+      }
     });
 
     // Theme Toggle (auto -> light -> dark)

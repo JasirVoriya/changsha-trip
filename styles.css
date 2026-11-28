@@ -1727,3 +1727,519 @@ a:hover {
   color: var(--ink-muted);
   padding-top: 8px;
 }
+
+/* ==========================================================================
+   Native-Style Mobile App Layout (< 1080px)
+   Bottom Thumb Tab Bar · Slide-Up Control Sheet · Full-Screen Map · Mini Player
+   ========================================================================== */
+
+.mobile-only,
+.mobile-bottom-nav,
+.mobile-scheme-bar,
+.sheet-header,
+.mobile-subbar,
+.map-back-pill {
+  display: none;
+}
+
+.control-deck-drawer {
+  display: contents;
+}
+
+.control-deck-sheet {
+  display: contents;
+}
+
+@media (max-width: 1079px) {
+  html, body {
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .app-shell {
+    padding: 8px 10px calc(78px + env(safe-area-inset-bottom, 0px));
+    gap: 8px;
+  }
+
+  /* Ultra-Compact Native Mobile App Header (~96px total!) */
+  .hero-header {
+    padding: 10px 12px;
+    gap: 8px;
+    border-radius: 14px;
+  }
+
+  .hero-top {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .hero-title-group {
+    gap: 3px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .hero-meta-row .meta-chip:not(.hotel-chip) {
+    display: none;
+  }
+
+  .hero-meta-row .hotel-chip {
+    font-size: 11px;
+    padding: 2px 8px;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .hero-title {
+    font-size: 15.5px;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hero-subtitle {
+    display: none;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+
+  #btn-start-tour,
+  #btn-toggle-deck {
+    display: none;
+  }
+
+  .hero-actions .btn {
+    padding: 6px 8px;
+    font-size: 11.5px;
+    min-height: 32px;
+  }
+
+  /* Tappable 1-Line Active Scheme Summary Bar -> opens Bottom Sheet */
+  .mobile-scheme-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    padding: 7px 10px;
+    border-radius: 9px;
+    background: var(--surface-subtle);
+    border: 1px solid var(--border);
+    cursor: pointer;
+    text-align: left;
+  }
+
+  .mobile-scheme-bar:active {
+    transform: scale(0.99);
+  }
+
+  .mobile-scheme-text {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--ink);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    flex: 1;
+  }
+
+  .mobile-scheme-cta {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--primary);
+    flex-shrink: 0;
+  }
+
+  /* Slide-Up Bottom Sheet Drawer for 6-Module Control Deck */
+  .control-deck-drawer {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1600;
+    background: rgba(15, 14, 13, 0.54);
+    backdrop-filter: blur(4px);
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .control-deck-drawer.open {
+    display: flex;
+  }
+
+  .control-deck-sheet {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 640px;
+    max-height: 86dvh;
+    background: var(--surface);
+    border-radius: 20px 20px 0 0;
+    border-top: 1px solid var(--border);
+    box-shadow: var(--shadow-lg);
+    padding: 10px 14px calc(18px + env(safe-area-inset-bottom, 0px));
+    overflow: hidden;
+    animation: sheet-up 0.22s cubic-bezier(0.2, 0.85, 0.3, 1);
+  }
+
+  @keyframes sheet-up {
+    from { transform: translateY(36px); opacity: 0.7; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  .sheet-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-subtle);
+    flex-shrink: 0;
+  }
+
+  .sheet-handle {
+    width: 38px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--border);
+    margin: 0 auto;
+  }
+
+  .sheet-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .control-deck {
+    border-top: 0;
+    padding-top: 10px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  /* Compact 1-Row 4-Stat Metric Bar on Mobile (Only shown on Trip view!) */
+  body:not([data-mobile-view="trip"]) .telemetry-grid {
+    display: none;
+  }
+
+  .telemetry-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+  }
+
+  .kpi-card {
+    padding: 7px 6px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2px;
+    border-radius: 10px;
+  }
+
+  .kpi-ring-wrap,
+  .kpi-icon-box,
+  .kpi-sub {
+    display: none;
+  }
+
+  .kpi-body {
+    align-items: center;
+  }
+
+  .kpi-label {
+    font-size: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 78px;
+  }
+
+  .kpi-value {
+    font-size: 14px;
+  }
+
+  /* Compact Feasibility Strip (Hidden on map/guide unless danger!) */
+  body[data-mobile-view="map"] .alert-strip.ok,
+  body[data-mobile-view="guide"] .alert-strip.ok {
+    display: none;
+  }
+
+  .alert-strip {
+    padding: 7px 10px;
+    font-size: 11.5px;
+    line-height: 1.45;
+    border-radius: 10px;
+  }
+
+  /* Mobile Single-View Routing via body[data-mobile-view] */
+  .workspace-grid {
+    display: block;
+  }
+
+  body[data-mobile-view="map"] .tabs-shell {
+    display: none;
+  }
+
+  body[data-mobile-view="map"] .map-column {
+    display: flex;
+    padding: 10px;
+    gap: 8px;
+    border-radius: 14px;
+  }
+
+  body[data-mobile-view="map"] .map-header > div:first-child > div {
+    display: none;
+  }
+
+  body[data-mobile-view="map"] .map-header .map-toolbar {
+    width: 100%;
+  }
+
+  body[data-mobile-view="map"] .map-header .seg-bar {
+    width: 100%;
+  }
+
+  body[data-mobile-view="map"] .map-column > .map-toolbar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+
+  body[data-mobile-view="map"] .map-column > .map-toolbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  body:not([data-mobile-view="map"]) .map-column {
+    display: none;
+  }
+
+  body:not([data-mobile-view="map"]) .tabs-shell {
+    display: block;
+    border-radius: 14px;
+  }
+
+  /* Full-Screen Ergonomic Map Viewport on Phone */
+  .map-viewport {
+    height: calc(100dvh - 335px);
+    min-height: 360px;
+    max-height: 540px;
+  }
+
+  .map-viewport.expanded {
+    height: calc(100dvh - 200px);
+    max-height: none;
+  }
+
+  .map-back-pill.visible {
+    display: inline-flex;
+  }
+
+  /* Hide Desktop 7-Tab Bar on Mobile, Use Native Sub-Switcher */
+  .tabs-bar {
+    display: none;
+  }
+
+  .mobile-subbar.visible {
+    display: flex;
+    padding: 10px 12px 0;
+  }
+
+  .mobile-subbar .seg-bar {
+    width: 100%;
+  }
+
+  .mobile-subbar .seg-opt {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  .tab-panel {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .panel-title {
+    font-size: 15px;
+  }
+
+  /* Mobile Ergonomic Itinerary Cards & Connectors */
+  .transit-connector {
+    margin-left: 10px;
+    padding: 8px 0 8px 12px;
+  }
+
+  .transit-pill {
+    padding: 8px 10px;
+    font-size: 11.5px;
+  }
+
+  .stop-head {
+    padding: 12px;
+  }
+
+  .stop-name {
+    font-size: 14px;
+  }
+
+  .stop-time-cluster {
+    width: 100%;
+    justify-content: flex-end;
+    padding-top: 2px;
+  }
+
+  .dur-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 15px;
+  }
+
+  .time-pill {
+    padding: 5px 10px;
+    font-size: 12.5px;
+  }
+
+  .stop-details {
+    padding: 11px 12px 13px;
+  }
+
+  .stop-ledger-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  /* Prevent iOS Safari / WeChat Auto-Zoom on Inputs */
+  .inline-input,
+  select,
+  input[type="text"],
+  input[type="number"] {
+    font-size: 16px !important;
+    min-height: 38px;
+  }
+
+  .btn-xs {
+    padding: 6px 10px;
+    font-size: 12px;
+    min-height: 32px;
+  }
+
+  .btn-sm {
+    padding: 8px 12px;
+    min-height: 36px;
+  }
+
+  .switch-pill {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  /* Dock Floating Audio Guide Player Right Above Mobile Bottom Nav */
+  .audio-dock {
+    position: fixed;
+    top: auto;
+    left: 10px;
+    right: 10px;
+    bottom: calc(68px + env(safe-area-inset-bottom, 0px));
+    z-index: 1200;
+    padding: 9px 12px;
+    border-radius: 13px;
+    gap: 8px;
+  }
+
+  .audio-dock-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .audio-dock #sel-audio-rate,
+  .audio-dock label.switch-pill {
+    display: none;
+  }
+
+  /* Toast sits above bottom nav */
+  .toast {
+    bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+    max-width: 90vw;
+    text-align: center;
+  }
+
+  /* Fixed Native-Style 5-Tab Bottom Navigation Bar */
+  .mobile-bottom-nav {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1300;
+    background: color-mix(in srgb, var(--surface) 92%, transparent);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-top: 1px solid var(--border);
+    padding: 5px 4px calc(6px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.06);
+  }
+
+  .mnav-btn {
+    position: relative;
+    border: 0;
+    background: transparent;
+    color: var(--ink-muted);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 4px 2px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: color 0.15s ease, background-color 0.15s ease;
+  }
+
+  .mnav-icon {
+    font-size: 19px;
+    line-height: 1.1;
+  }
+
+  .mnav-label {
+    font-size: 10.5px;
+    font-weight: 600;
+    line-height: 1.1;
+  }
+
+  .mnav-btn[aria-current="page"] {
+    color: var(--primary);
+    background: var(--primary-soft);
+  }
+
+  .mnav-dot {
+    position: absolute;
+    top: 3px;
+    right: calc(50% - 16px);
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--guide);
+    display: none;
+  }
+
+  .mnav-dot.live {
+    display: block;
+  }
+
+  .footer-bar {
+    display: none;
+  }
+}
